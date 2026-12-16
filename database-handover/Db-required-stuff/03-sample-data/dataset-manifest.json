@@ -1,0 +1,103 @@
+{
+  "generated_from": "database/scripts/generate_dataset.py",
+  "generated_at": "2026-12-15T00:00:00+00:00",
+  "businesses": {
+    "A": "a0000000-0000-4000-8000-000000000001",
+    "B": "b0000000-0000-4000-8000-000000000001",
+    "C": "c0000000-0000-4000-8000-000000000001"
+  },
+  "test_users": [
+    {
+      "key": "A_OWNER",
+      "email": "talverse-a-owner@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000001",
+      "role": "owner",
+      "business": "A"
+    },
+    {
+      "key": "A_ADMIN",
+      "email": "talverse-a-admin@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000002",
+      "role": "admin",
+      "business": "A"
+    },
+    {
+      "key": "A_STAFF",
+      "email": "talverse-a-staff@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000003",
+      "role": "staff",
+      "business": "A"
+    },
+    {
+      "key": "B_OWNER",
+      "email": "talverse-b-owner@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000004",
+      "role": "owner",
+      "business": "B"
+    },
+    {
+      "key": "B_STAFF",
+      "email": "talverse-b-staff@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000005",
+      "role": "staff",
+      "business": "B"
+    },
+    {
+      "key": "C_OWNER",
+      "email": "talverse-c-owner@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000006",
+      "role": "owner",
+      "business": "C"
+    },
+    {
+      "key": "C_ADMIN",
+      "email": "talverse-c-admin@talverse.test",
+      "uuid_placeholder": "e0000000-0000-4000-8000-000000000007",
+      "role": "admin",
+      "business": "C"
+    }
+  ],
+  "tables": {
+    "profiles": 7,
+    "businesses": 3,
+    "business_settings": 3,
+    "assistant_settings": 3,
+    "memberships": 7,
+    "business_invitations": 2,
+    "product_categories": 10,
+    "products": 32,
+    "product_variants": 47,
+    "product_images": 32,
+    "inventory_movements": 62,
+    "customers": 38,
+    "customer_channel_identities": 38,
+    "customer_consent_records": 24,
+    "orders": 26,
+    "order_items": 39,
+    "conversations": 18,
+    "messages": 108,
+    "leads": 14,
+    "follow_ups": 8,
+    "knowledge_documents": 12,
+    "knowledge_chunks": 36,
+    "ai_execution_logs": 36,
+    "ai_model_usage": 27,
+    "integrations": 4,
+    "webhook_events": 8,
+    "audit_logs": 12,
+    "plans": 3,
+    "subscriptions": 3,
+    "usage_records": 9,
+    "automations": 6,
+    "automation_runs": 12,
+    "notifications": 12
+  },
+  "total_rows": 701,
+  "notes": [
+    "Profiles/memberships reference placeholder user UUIDs; seed.sql resolves real Auth users by email.",
+    "knowledge_chunks.embedding is NULL (no fake vectors); real embeddings need the embedding worker.",
+    "plans pricing is placeholder sample data pending founder decision.",
+    "integrations.vault_secret_id is NULL; no secrets in dataset.",
+    "Business C is a beauty salon represented via products/knowledge until services extension is approved."
+  ]
+}

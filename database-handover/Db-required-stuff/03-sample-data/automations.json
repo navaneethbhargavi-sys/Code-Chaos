@@ -1,0 +1,122 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000007201",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Relance conversation inactive",
+    "trigger_type": "conversation_idle",
+    "action_type": "send_follow_up",
+    "channel_type": "whatsapp",
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000007202",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Notification nouveau lead",
+    "trigger_type": "lead_created",
+    "action_type": "notify_staff",
+    "channel_type": null,
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000007201",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "name": "Relance conversation inactive",
+    "trigger_type": "conversation_idle",
+    "action_type": "send_follow_up",
+    "channel_type": "whatsapp",
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000007202",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "name": "Notification nouveau lead",
+    "trigger_type": "lead_created",
+    "action_type": "notify_staff",
+    "channel_type": null,
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000007201",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "name": "Relance conversation inactive",
+    "trigger_type": "conversation_idle",
+    "action_type": "send_follow_up",
+    "channel_type": "whatsapp",
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000007202",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "name": "Notification nouveau lead",
+    "trigger_type": "lead_created",
+    "action_type": "notify_staff",
+    "channel_type": null,
+    "status": "active",
+    "template_key": "sample_v1",
+    "config": {
+      "sample": true
+    },
+    "last_run_at": "2026-12-05T08:00:00+00:00",
+    "created_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-10T09:00:00+00:00",
+    "updated_at": "2026-03-10T09:00:00+00:00"
+  }
+]

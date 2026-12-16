@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "rule": "actual_live_plans = rows currently in the LIVE plans table (owner-confirmed 2026-12-16). Migration 00022 seeds NO plans; these 3 rows arrived via the Batch 3 sample seed (673-row no-auth variant applied 2026-12-16) and are seeded_sample_plans below. They are metadata.sample=true placeholders, NOT production pricing — never quote them commercially. Founder pricing decision still pending.",
+    "actual_live_status": "SEEDED SAMPLE PLACEHOLDERS ONLY (3 rows: starter/growth/scale): present in live since the 2026-12-16 sample seeding (owner-confirmed; verify_seed.sql run the same day). No production pricing is configured. Re-confirm with testing/inspect_database.sql section 12 (plans_live) before quoting any commercial limit.",
+    "verification": "Owner-confirmed live presence 2026-12-16; the handover author did not query the live DB directly."
+  },
+  "actual_live_plans": [
+    {
+      "id": "f0000000-0000-4000-8000-000000000001",
+      "code": "starter",
+      "name": "Starter",
+      "description": "Pour démarrer",
+      "monthly_price_centimes": 9900,
+      "currency": "MAD",
+      "max_team_members": 2,
+      "max_products": 50,
+      "max_customers": 200,
+      "max_ai_messages_per_month": 1000,
+      "max_channels": 1,
+      "max_knowledge_documents": 10,
+      "is_active": true,
+      "sort_order": 1,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "f0000000-0000-4000-8000-000000000002",
+      "code": "growth",
+      "name": "Growth",
+      "description": "Pour les boutiques en croissance",
+      "monthly_price_centimes": 29900,
+      "currency": "MAD",
+      "max_team_members": 5,
+      "max_products": 500,
+      "max_customers": 2000,
+      "max_ai_messages_per_month": 5000,
+      "max_channels": 2,
+      "max_knowledge_documents": 50,
+      "is_active": true,
+      "sort_order": 2,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "f0000000-0000-4000-8000-000000000003",
+      "code": "scale",
+      "name": "Scale",
+      "description": "Pour les équipes établies",
+      "monthly_price_centimes": 79900,
+      "currency": "MAD",
+      "max_team_members": null,
+      "max_products": null,
+      "max_customers": null,
+      "max_ai_messages_per_month": null,
+      "max_channels": 5,
+      "max_knowledge_documents": null,
+      "is_active": true,
+      "sort_order": 3,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    }
+  ],
+  "seeded_sample_plans": [
+    {
+      "id": "f0000000-0000-4000-8000-000000000001",
+      "code": "starter",
+      "name": "Starter",
+      "description": "Pour démarrer",
+      "monthly_price_centimes": 9900,
+      "currency": "MAD",
+      "max_team_members": 2,
+      "max_products": 50,
+      "max_customers": 200,
+      "max_ai_messages_per_month": 1000,
+      "max_channels": 1,
+      "max_knowledge_documents": 10,
+      "is_active": true,
+      "sort_order": 1,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "f0000000-0000-4000-8000-000000000002",
+      "code": "growth",
+      "name": "Growth",
+      "description": "Pour les boutiques en croissance",
+      "monthly_price_centimes": 29900,
+      "currency": "MAD",
+      "max_team_members": 5,
+      "max_products": 500,
+      "max_customers": 2000,
+      "max_ai_messages_per_month": 5000,
+      "max_channels": 2,
+      "max_knowledge_documents": 50,
+      "is_active": true,
+      "sort_order": 2,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "f0000000-0000-4000-8000-000000000003",
+      "code": "scale",
+      "name": "Scale",
+      "description": "Pour les équipes établies",
+      "monthly_price_centimes": 79900,
+      "currency": "MAD",
+      "max_team_members": null,
+      "max_products": null,
+      "max_customers": null,
+      "max_ai_messages_per_month": null,
+      "max_channels": 5,
+      "max_knowledge_documents": null,
+      "is_active": true,
+      "sort_order": 3,
+      "metadata": {
+        "sample": true,
+        "note": "Placeholder sample pricing — founder decision pending"
+      },
+      "created_at": "2026-01-01T00:00:00+00:00",
+      "updated_at": "2026-01-01T00:00:00+00:00"
+    }
+  ]
+}

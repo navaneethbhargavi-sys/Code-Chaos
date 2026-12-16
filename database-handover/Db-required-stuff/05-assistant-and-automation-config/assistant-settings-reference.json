@@ -1,0 +1,179 @@
+{
+  "_meta": {
+    "table": "public.assistant_settings",
+    "primary_key": "business_id (FK -> businesses.id ON DELETE CASCADE) — singleton per business",
+    "verification": "Column set/types VERIFIED by seed.sql INSERT list + sample JSON keys + security-review live note (permitted_capabilities text[]). Defaults/CHECKs from missing 00005 are UNVERIFIED except permitted_capabilities default (live-inspected).",
+    "jsonb_structure_enforcement": "NONE proven. No CHECK/trigger in saved migrations constrains handoff_rules keys. Structures below are observed-in-sample or PROPOSED."
+  },
+  "columns": {
+    "business_id": {
+      "type": "uuid",
+      "pk": true,
+      "not_null": true
+    },
+    "assistant_name": {
+      "type": "text",
+      "not_null": false,
+      "default": null,
+      "note": "Free text display name e.g. 'Sara'. No CHECK proven."
+    },
+    "personality": {
+      "type": "text",
+      "not_null": false,
+      "default": null,
+      "note": "Free text. Sample value: 'helpful and professional' on all 3 businesses."
+    },
+    "supported_languages": {
+      "type": "text[]",
+      "element_values_proven": [
+        "en",
+        "fr",
+        "ar",
+        "darija"
+      ],
+      "default": "UNVERIFIED (missing 00005); reconstructed baseline uses all four",
+      "note": "No element CHECK proven. Element domain mirrors customers.preferred_language CHECK (00009)."
+    },
+    "automation_enabled": {
+      "type": "boolean",
+      "not_null": true,
+      "default": "UNVERIFIED (missing 00005); reconstructed baseline uses false"
+    },
+    "handoff_rules": {
+      "type": "jsonb",
+      "default": "'{}' (reconstructed; unverified)",
+      "observed_structure": {
+        "technical_issue": "boolean",
+        "angry_customer": "boolean"
+      },
+      "observed_example": {
+        "technical_issue": true,
+        "angry_customer": true
+      },
+      "status": "OBSERVED_IN_SAMPLE_ONLY — not DB-enforced"
+    },
+    "permitted_capabilities": {
+      "type": "text[]",
+      "default_live_inspected": [
+        "search_products",
+        "get_product_details",
+        "check_stock",
+        "get_product_price",
+        "search_knowledge_base",
+        "create_order_draft",
+        "create_lead",
+        "schedule_followup",
+        "handoff_to_human"
+      ],
+      "status": "DEFAULT live-inspected 2026-12-15; element CHECK unverified"
+    },
+    "created_at": {
+      "type": "timestamptz",
+      "not_null": true,
+      "default": "now() (inferred)"
+    },
+    "updated_at": {
+      "type": "timestamptz",
+      "not_null": true,
+      "default": "now() (inferred)"
+    }
+  },
+  "sample_rows_NOT_live": [
+    {
+      "business_id": "a0000000-0000-4000-8000-000000000001",
+      "assistant_name": "Sara",
+      "personality": "helpful and professional",
+      "supported_languages": [
+        "en",
+        "fr",
+        "ar",
+        "darija"
+      ],
+      "permitted_capabilities": [
+        "search_products",
+        "get_product_details",
+        "check_stock",
+        "get_product_price",
+        "search_knowledge_base",
+        "create_order_draft",
+        "create_lead",
+        "schedule_followup",
+        "handoff_to_human"
+      ],
+      "handoff_rules": {
+        "technical_issue": true,
+        "angry_customer": true
+      },
+      "automation_enabled": true
+    },
+    {
+      "business_id": "b0000000-0000-4000-8000-000000000001",
+      "assistant_name": "Adam",
+      "personality": "helpful and professional",
+      "supported_languages": [
+        "en",
+        "fr",
+        "ar",
+        "darija"
+      ],
+      "permitted_capabilities": [
+        "search_products",
+        "get_product_details",
+        "check_stock",
+        "get_product_price",
+        "search_knowledge_base",
+        "create_order_draft",
+        "create_lead",
+        "schedule_followup",
+        "handoff_to_human"
+      ],
+      "handoff_rules": {
+        "technical_issue": true,
+        "angry_customer": true
+      },
+      "automation_enabled": true
+    },
+    {
+      "business_id": "c0000000-0000-4000-8000-000000000001",
+      "assistant_name": "Nour",
+      "personality": "helpful and professional",
+      "supported_languages": [
+        "en",
+        "fr",
+        "ar",
+        "darija"
+      ],
+      "permitted_capabilities": [
+        "search_products",
+        "get_product_details",
+        "check_stock",
+        "get_product_price",
+        "search_knowledge_base",
+        "create_order_draft",
+        "create_lead",
+        "schedule_followup",
+        "handoff_to_human"
+      ],
+      "handoff_rules": {
+        "technical_issue": true,
+        "angry_customer": true
+      },
+      "automation_enabled": true
+    }
+  ],
+  "proposed_handoff_rules_contract_NOT_IMPLEMENTED": {
+    "_status": "PROPOSAL for the AI developer — the DB accepts any jsonb today.",
+    "example": {
+      "technical_issue": true,
+      "angry_customer": true,
+      "payment_dispute": true,
+      "legal_request": true,
+      "keywords": [
+        "human",
+        "agent",
+        "manager"
+      ]
+    },
+    "reasoning": "Keeps observed boolean flags, adds only obvious boolean triggers; keywords array is the smallest useful extension. Adopt by app convention + tests, not by CHECK, unless stricter validation is wanted."
+  }
+}

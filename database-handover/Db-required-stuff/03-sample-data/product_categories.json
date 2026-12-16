@@ -1,0 +1,92 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000000101",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Robes",
+    "description": "Catégorie Robes (sample)",
+    "display_order": 1,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000000102",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Hauts",
+    "description": "Catégorie Hauts (sample)",
+    "display_order": 2,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000000103",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Bas",
+    "description": "Catégorie Bas (sample)",
+    "display_order": 3,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000000104",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "name": "Accessoires",
+    "description": "Catégorie Accessoires (sample)",
+    "display_order": 4,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000000101",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "name": "Audio",
+    "description": "Catégorie Audio (sample)",
+    "display_order": 1,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000000102",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "name": "Énergie",
+    "description": "Catégorie Énergie (sample)",
+    "display_order": 2,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000000103",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "name": "Accessoires",
+    "description": "Catégorie Accessoires (sample)",
+    "display_order": 3,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000000101",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "name": "Soins visage",
+    "description": "Catégorie Soins visage (sample)",
+    "display_order": 1,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000000102",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "name": "Cheveux",
+    "description": "Catégorie Cheveux (sample)",
+    "display_order": 2,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000000103",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "name": "Maquillage",
+    "description": "Catégorie Maquillage (sample)",
+    "display_order": 3,
+    "created_at": "2026-02-01T09:00:00+00:00",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  }
+]

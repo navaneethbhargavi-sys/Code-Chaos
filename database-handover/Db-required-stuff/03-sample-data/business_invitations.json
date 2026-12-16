@@ -1,0 +1,24 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000000900",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "email": "invite.vendor@talverse.test",
+    "role": "staff",
+    "status": "pending",
+    "invited_by": "e0000000-0000-4000-8000-000000000001",
+    "expires_at": "2026-12-22T09:00:00+00:00",
+    "accepted_at": null,
+    "created_at": "2026-12-08T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000000900",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "email": "invite.support@talverse.test",
+    "role": "admin",
+    "status": "pending",
+    "invited_by": "e0000000-0000-4000-8000-000000000004",
+    "expires_at": "2026-12-22T09:00:00+00:00",
+    "accepted_at": null,
+    "created_at": "2026-12-09T09:00:00+00:00"
+  }
+]

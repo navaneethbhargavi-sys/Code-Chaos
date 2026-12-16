@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "verification": "Model identity is EXPLICITLY documented (migration 00015 header + docs/database-progress.md 'Embedding model (confirmed by user)'), NOT guessed from dimensions. The owner-run inspection bundle (2026-12-15) confirmed the vector extension; re-confirm the live column type via testing/inspect_database.sql section 13 (format_type attname='embedding') if quoting it."
+  },
+  "extension": {
+    "name": "vector",
+    "schema": "extensions (Supabase) / public fallback via search_path in 00016",
+    "installed_by": "20261215000015: CREATE EXTENSION IF NOT EXISTS vector"
+  },
+  "column": {
+    "table": "public.knowledge_chunks",
+    "name": "embedding",
+    "type": "vector(1536)",
+    "nullable": true,
+    "null_meaning": "chunk written but not yet embedded (backend worker fills it; sample data leaves NULL — no fake vectors)"
+  },
+  "dimensions": 1536,
+  "embedding_model": {
+    "name": "text-embedding-3-small",
+    "basis": "Confirmed by user and recorded in 00015 header comment and database-progress.md; dimension 1536 is a consequence, not the evidence.",
+    "change_rule": "Changing model re-dimensions or re-models every vector: column width is fixed at 1536. A different-dimension model requires a new column + backfill migration."
+  },
+  "index": {
+    "name": "idx_knowledge_chunks_embedding_hnsw",
+    "definition": "USING hnsw (embedding vector_cosine_ops) — 00015:117-118",
+    "operator_class": "vector_cosine_ops"
+  },
+  "operators": {
+    "cosine_distance": "<=>",
+    "similarity_expression": "1 - (embedding <=> query_embedding)"
+  },
+  "search_function": {
+    "name": "public.search_knowledge_chunks",
+    "exists": true,
+    "signature": "search_knowledge_chunks(p_business_id uuid, p_query_embedding vector(1536), p_match_count int DEFAULT 5, p_min_similarity double precision DEFAULT 0) RETURNS TABLE(chunk_id uuid, document_id uuid, chunk_index int, content text, similarity double precision)",
+    "file": "references/knowledge-functions.sql (verbatim 00016)",
+    "tenant_isolation": "business_id filter inside SQL + documents.status='ready' only + membership assert for authenticated callers; service_role trusted path must pass correct business_id",
+    "limits": "match_count validated 1..100; wrong-dimension query vector rejected by Postgres type system",
+    "security": "SECURITY DEFINER, STABLE, search_path=public,extensions (documented pgvector exception), EXECUTE revoked from PUBLIC, granted authenticated+service_role"
+  }
+}

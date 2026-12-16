@@ -1,0 +1,218 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000005001",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "title": "Politique de livraison et retours",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Livraison partout au Maroc en 24-72h. Frais fixes 20 MAD, gratuits dès 500 MAD. Paiement à la livraison (COD). Retours sous 14 jours si le produit n'a pas été porté, étiquette présente.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000001",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005002",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "title": "Guide des tailles",
+    "document_type": "manual",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Nos tailles correspondent aux standards européens. Pour les robes, prenez votre taille habituelle. En cas de doute entre deux tailles, choisissez la plus grande.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000001",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005003",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "title": "Paiement et COD",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Nous acceptons le paiement à la livraison en espèces. Un acompte peut être demandé pour les commandes supérieures à 800 MAD.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000001",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005004",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "title": "Entretien des vêtements",
+    "document_type": "manual",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Laver à 30 degrés, sécher à l'air libre. Ne pas repasser directement sur les imprimés.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000001",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005001",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "title": "Garantie et retours",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Garantie 12 mois sur les appareils électroniques. Retours sous 14 jours si le produit est intact et complet.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000004",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005002",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "title": "Livraison et installation",
+    "document_type": "manual",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Livraison 24-72h. L'installation de base (connexion Bluetooth) est incluse par téléphone.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000004",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005003",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "title": "Questions techniques",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Si votre casque ne s'associe pas, maintenez le bouton power 5 secondes puis réessayez. Contactez le support si le problème persiste.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000004",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005004",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "title": "Politique d'échange",
+    "document_type": "other",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Un échange est possible sous 7 jours pour un modèle équivalent, facture requise.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000004",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005001",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "title": "Catalogue des services et tarifs",
+    "document_type": "manual",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Services du salon : coupe à partir de 150 MAD, coloration à partir de 400 MAD, soin visage 250 MAD, pose vernis gel 180 MAD. Rendez-vous par WhatsApp ou téléphone. (Prestations fictives — extension rendez-vous non encore approuvée.)",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000006",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005002",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "title": "Politique d'annulation",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Annulation gratuite jusqu'à 2 heures avant le rendez-vous. En cas de retard supérieur à 15 minutes, le rendez-vous peut être reporté.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000006",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005003",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "title": "Soins et conseils d'entretien",
+    "document_type": "manual",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Après une coloration, utilisez un shampoing sans sulfate et un masque nourrissant une fois par semaine.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000006",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005004",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "title": "Questions fréquentes",
+    "document_type": "faq",
+    "storage_path": null,
+    "source_url": null,
+    "content": "Nous sommes ouverts du lundi au samedi, fermés le dimanche. Le paiement est accepté sur place, espèces et carte.",
+    "status": "ready",
+    "error_message": null,
+    "chunk_count": 3,
+    "metadata": {
+      "sample": true
+    },
+    "created_by": "e0000000-0000-4000-8000-000000000006",
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  }
+]

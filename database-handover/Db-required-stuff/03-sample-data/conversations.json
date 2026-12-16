@@ -1,0 +1,344 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000003001",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001001",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001501",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.01",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003002",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001003",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001503",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.02",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003003",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001005",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001505",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.03",
+    "status": "resolved",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003004",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001007",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001507",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.04",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003005",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001009",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001509",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.05",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003006",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001011",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001511",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.06",
+    "status": "resolved",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003007",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "customer_id": "a0000000-0000-4000-8000-000000001013",
+    "channel_identity_id": "a0000000-0000-4000-8000-000000001513",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.a.07",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000003",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003001",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001001",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001501",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.01",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003002",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001003",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001503",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.02",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003003",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001005",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001505",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.03",
+    "status": "resolved",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003004",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001007",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001507",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.04",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003005",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001009",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001509",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.05",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003006",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "customer_id": "b0000000-0000-4000-8000-000000001011",
+    "channel_identity_id": "b0000000-0000-4000-8000-000000001511",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.b.06",
+    "status": "resolved",
+    "assigned_to": "e0000000-0000-4000-8000-000000000005",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003001",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "customer_id": "c0000000-0000-4000-8000-000000001001",
+    "channel_identity_id": "c0000000-0000-4000-8000-000000001501",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.c.01",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000007",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003002",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "customer_id": "c0000000-0000-4000-8000-000000001003",
+    "channel_identity_id": "c0000000-0000-4000-8000-000000001503",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.c.02",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000007",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003003",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "customer_id": "c0000000-0000-4000-8000-000000001005",
+    "channel_identity_id": "c0000000-0000-4000-8000-000000001505",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.c.03",
+    "status": "resolved",
+    "assigned_to": "e0000000-0000-4000-8000-000000000007",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003004",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "customer_id": "c0000000-0000-4000-8000-000000001007",
+    "channel_identity_id": "c0000000-0000-4000-8000-000000001507",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.c.04",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000007",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003005",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "customer_id": "c0000000-0000-4000-8000-000000001009",
+    "channel_identity_id": "c0000000-0000-4000-8000-000000001509",
+    "channel_type": "whatsapp",
+    "external_conversation_id": "sample.wa.c.05",
+    "status": "open",
+    "assigned_to": "e0000000-0000-4000-8000-000000000007",
+    "takeover_by": null,
+    "takeover_at": null,
+    "ai_paused": false,
+    "last_message_at": "2026-12-01T12:00:00+00:00",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-11-20T10:00:00+00:00",
+    "updated_at": "2026-12-01T12:00:00+00:00"
+  }
+]

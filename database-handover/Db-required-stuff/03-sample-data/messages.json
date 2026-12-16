@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000003200",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a11",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003201",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Fatima ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a12",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003202",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a13",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003203",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Robe longue fleurie. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a14",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003204",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a15",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003205",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a16",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003220",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a21",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003221",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Khadija ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a22",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003222",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a23",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003223",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Jean slim stretch. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a24",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003224",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a25",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003225",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a26",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003240",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a31",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003241",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Sara ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a32",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003242",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a33",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003243",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : T-shirt coton bio. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a34",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003244",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a35",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003245",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a36",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003260",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a41",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003261",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Imane ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a42",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003262",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a43",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003263",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Chemise lin homme. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a44",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003264",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a45",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003265",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a46",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003280",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a51",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003281",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Lina ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a52",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003282",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a53",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003283",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Ensemble abaya satin. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a54",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003284",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a55",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003285",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a56",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003300",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a61",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003301",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Nadia ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a62",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003302",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a63",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003303",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Veste en jean. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a64",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003304",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a65",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003305",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a66",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003320",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a71",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003321",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Mouna ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a72",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003322",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a73",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003323",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Sac bandoulière cuir. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a74",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003324",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a75",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000003325",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.a76",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003200",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b11",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003201",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Zineb ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b12",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003202",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b13",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003203",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Casque Bluetooth ANC. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b14",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003204",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b15",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003205",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b16",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003220",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b21",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003221",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Salma ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b22",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003222",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b23",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003223",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Écouteurs sans fil Pro. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b24",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003224",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b25",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003225",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b26",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003240",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b31",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003241",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Dounia ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b32",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003242",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b33",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003243",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Montre connectée Fit. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b34",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003244",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b35",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003245",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b36",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003260",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b41",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003261",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Siham ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b42",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003262",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b43",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003263",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Chargeur rapide 65W. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b44",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003264",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b45",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003265",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b46",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003280",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b51",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003281",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Rim ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b52",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003282",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b53",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003283",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Batterie externe 20000mAh. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b54",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003284",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b55",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003285",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b56",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003300",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b61",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003301",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Kenza ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b62",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003302",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b63",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003303",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Enceinte portable. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b64",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003304",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b65",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000003305",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.b66",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003200",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c11",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003201",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Mariam ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c12",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003202",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c13",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003203",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Huile d'argan pure 100ml. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c14",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003204",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c15",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003205",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c16",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003220",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c21",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003221",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Ines ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c22",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003222",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c23",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003223",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Sérum vitamine C. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c24",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003224",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c25",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003225",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c26",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003240",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c31",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003241",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Chaimae ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c32",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003242",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c33",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003243",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Masque capillaire kératine. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c34",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003244",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c35",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003245",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c36",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003260",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c41",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003261",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Farah ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c42",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003262",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c43",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003263",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Crème hydratante visage. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c44",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003264",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c45",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003265",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c46",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003280",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Bonjour, je veux commander ce produit. Il est disponible ?",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c51",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00",
+    "updated_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003281",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Bonjour Latifa ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c52",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:07:00+00:00",
+    "updated_at": "2026-12-01T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003282",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Parfait. Je confirme la commande, merci.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c53",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:14:00+00:00",
+    "updated_at": "2026-12-01T10:14:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003283",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "ai",
+    "body": "Commande enregistrée (brouillon) : Rouge à lèvres mat. Un membre de l'équipe va vous confirmer par WhatsApp.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c54",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:21:00+00:00",
+    "updated_at": "2026-12-01T10:21:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003284",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "inbound",
+    "sender_type": "customer",
+    "body": "Merci ! À très vite.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c55",
+    "status": "received",
+    "read_at": null,
+    "sent_by": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:28:00+00:00",
+    "updated_at": "2026-12-01T10:28:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000003285",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "channel_type": "whatsapp",
+    "direction": "outbound",
+    "sender_type": "staff",
+    "body": "Merci pour votre confiance, nous préparons votre commande avec soin.",
+    "message_type": "text",
+    "media_url": null,
+    "external_message_id": "sample.wamid.c56",
+    "status": "read",
+    "read_at": "2026-12-01T11:00:00+00:00",
+    "sent_by": "e0000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:35:00+00:00",
+    "updated_at": "2026-12-01T10:35:00+00:00"
+  }
+]

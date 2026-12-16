@@ -1,0 +1,137 @@
+[
+  {
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "delivery_policy": "Livraison 24-72h partout au Maroc, 20 MAD, gratuite dès 500 MAD. Paiement à la livraison.",
+    "return_policy": "Retours sous 14 jours, produit non utilisé. Échange gratuit, remboursement sous 7 jours.",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "19:00"
+      ],
+      "tue": [
+        "09:00",
+        "19:00"
+      ],
+      "wed": [
+        "09:00",
+        "19:00"
+      ],
+      "thu": [
+        "09:00",
+        "19:00"
+      ],
+      "fri": [
+        "09:00",
+        "13:00",
+        "15:00",
+        "19:00"
+      ],
+      "sat": [
+        "09:00",
+        "18:00"
+      ],
+      "sun": null
+    },
+    "notification_preferences": {
+      "new_order": true,
+      "lead_created": true,
+      "handoff_requested": true
+    },
+    "regional_settings": {
+      "country": "MA",
+      "city": "Casablanca"
+    },
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  },
+  {
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "delivery_policy": "Livraison 24-72h partout au Maroc, 20 MAD, gratuite dès 500 MAD. Paiement à la livraison.",
+    "return_policy": "Retours sous 14 jours, produit non utilisé. Échange gratuit, remboursement sous 7 jours.",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "19:00"
+      ],
+      "tue": [
+        "09:00",
+        "19:00"
+      ],
+      "wed": [
+        "09:00",
+        "19:00"
+      ],
+      "thu": [
+        "09:00",
+        "19:00"
+      ],
+      "fri": [
+        "09:00",
+        "13:00",
+        "15:00",
+        "19:00"
+      ],
+      "sat": [
+        "09:00",
+        "18:00"
+      ],
+      "sun": null
+    },
+    "notification_preferences": {
+      "new_order": true,
+      "lead_created": true,
+      "handoff_requested": true
+    },
+    "regional_settings": {
+      "country": "MA",
+      "city": "Rabat"
+    },
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  },
+  {
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "delivery_policy": "Produits livrés au salon ou expédiés 24-48h. Services sur rendez-vous (voir documents).",
+    "return_policy": "Retours sous 14 jours, produit non utilisé. Échange gratuit, remboursement sous 7 jours.",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "19:00"
+      ],
+      "tue": [
+        "09:00",
+        "19:00"
+      ],
+      "wed": [
+        "09:00",
+        "19:00"
+      ],
+      "thu": [
+        "09:00",
+        "19:00"
+      ],
+      "fri": [
+        "09:00",
+        "13:00",
+        "15:00",
+        "19:00"
+      ],
+      "sat": [
+        "09:00",
+        "18:00"
+      ],
+      "sun": null
+    },
+    "notification_preferences": {
+      "new_order": true,
+      "lead_created": true,
+      "handoff_requested": true
+    },
+    "regional_settings": {
+      "country": "MA",
+      "city": "Marrakech"
+    },
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  }
+]

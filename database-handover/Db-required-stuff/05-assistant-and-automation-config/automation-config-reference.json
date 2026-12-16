@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "tables": [
+      "public.automations",
+      "public.automation_runs"
+    ],
+    "source": "20261215000024_automations_notifications.sql",
+    "config_enforcement": "NONE. config jsonb DEFAULT '{}' with no CHECK/trigger/function validating keys in saved migrations. Sample rows use config={\"sample\": true} and template_key='sample_v1' placeholders. Every config/template shape below beyond the enum columns is PROPOSED.",
+    "verification": "Enum columns VERIFIED_IN_SAVED_MIGRATION; config contents UNVERIFIED/PROPOSED."
+  },
+  "automations_columns": {
+    "trigger_type": {
+      "values": [
+        "scheduled",
+        "lead_created",
+        "conversation_idle",
+        "order_status_changed",
+        "manual"
+      ],
+      "source": "00024:26-28 CHECK (automations) and 00024:79-81 (automation_runs.trigger_type, denormalized copy)",
+      "verification": "VERIFIED_IN_SAVED_MIGRATION"
+    },
+    "action_type": {
+      "values": [
+        "send_follow_up",
+        "create_follow_up",
+        "notify_staff",
+        "webhook"
+      ],
+      "source": "00024:29-31 CHECK",
+      "verification": "VERIFIED_IN_SAVED_MIGRATION"
+    },
+    "channel_type": {
+      "values_nullable": [
+        "whatsapp",
+        "instagram",
+        "messenger",
+        "web",
+        null
+      ],
+      "source": "00024:32 CHECK (channel_type IS NULL OR IN (...))",
+      "note": "Required semantically for send_* actions on a customer channel; NULL for notify_staff/webhook/manual-internal. DB does not enforce that pairing."
+    },
+    "status": {
+      "values": [
+        "draft",
+        "active",
+        "paused",
+        "archived"
+      ],
+      "source": "00024:35-36 CHECK",
+      "verification": "VERIFIED_IN_SAVED_MIGRATION",
+      "default": "draft"
+    },
+    "template_key": {
+      "type": "text nullable",
+      "note": "Free-text key into the backend template registry. No FK/CHECK. Sample: 'sample_v1'."
+    },
+    "config": {
+      "type": "jsonb",
+      "default": "'{}'",
+      "structure": "PROPOSED per (trigger,action) below"
+    },
+    "unique": "UNIQUE(business_id, name) — one automation name per business (00024:43)"
+  },
+  "automation_runs_columns": {
+    "status": {
+      "values": [
+        "pending",
+        "running",
+        "success",
+        "failed",
+        "skipped"
+      ],
+      "source": "00024:83-84 CHECK",
+      "verification": "VERIFIED_IN_SAVED_MIGRATION",
+      "default": "pending"
+    },
+    "trigger_type": "denormalized copy of the automation's trigger_type at run time (same CHECK)",
+    "dedup_key": {
+      "type": "text nullable",
+      "unique": "partial UNIQUE(business_id, dedup_key) WHERE dedup_key IS NOT NULL (00024:102-104) — idempotent claiming",
+      "retry": "attempt_count int >=0; error_message text; started_at/finished_at with CHECK finished>=started"
+    },
+    "reference_type_id": "free text + uuid polymorphic pointer (e.g. lead/order/conversation); no FK by design",
+    "result_details": {
+      "type": "jsonb nullable",
+      "structure": "PROPOSED: {\"follow_up_id\": uuid, \"external_message_id\": text} per action; see examples"
+    },
+    "metadata": {
+      "type": "jsonb",
+      "default": "'{}'"
+    }
+  },
+  "proposed_config_examples_NOT_IMPLEMENTED": {
+    "_status": "PROPOSAL for AI/automation developer. Illustrates the minimum keys a worker would need; nothing in the DB rejects other shapes today.",
+    "examples": [
+      {
+        "trigger_type": "conversation_idle",
+        "action_type": "send_follow_up",
+        "channel_type": "whatsapp",
+        "template_key": "follow_up_v1",
+        "config": {
+          "idle_minutes": 1440,
+          "consent_required": true
+        }
+      },
+      {
+        "trigger_type": "lead_created",
+        "action_type": "notify_staff",
+        "channel_type": null,
+        "template_key": "staff_new_lead_v1",
+        "config": {
+          "role": "admin"
+        }
+      },
+      {
+        "trigger_type": "scheduled",
+        "action_type": "create_follow_up",
+        "channel_type": "whatsapp",
+        "template_key": "follow_up_v1",
+        "config": {
+          "cron": "0 9 * * *",
+          "timezone": "Africa/Casablanca"
+        }
+      },
+      {
+        "trigger_type": "order_status_changed",
+        "action_type": "webhook",
+        "channel_type": null,
+        "template_key": null,
+        "config": {
+          "url_ref": "vault:orders_webhook",
+          "events": [
+            "shipped",
+            "delivered"
+          ]
+        }
+      },
+      {
+        "trigger_type": "manual",
+        "action_type": "notify_staff",
+        "channel_type": null,
+        "template_key": "manual_test_v1",
+        "config": {}
+      }
+    ],
+    "pairing_guidance": "send_follow_up implies a customer channel + template_key; notify_staff implies no external channel; webhook implies an endpoint reference (never a raw secret in config — vault_secret_id pattern from integrations). These are contract proposals, not DB rules."
+  },
+  "sample_rows_NOT_live": [
+    {
+      "id": "a0000000-0000-4000-8000-000000007201",
+      "business_id": "a0000000-0000-4000-8000-000000000001",
+      "name": "Relance conversation inactive",
+      "trigger_type": "conversation_idle",
+      "action_type": "send_follow_up",
+      "channel_type": "whatsapp",
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000002",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    },
+    {
+      "id": "a0000000-0000-4000-8000-000000007202",
+      "business_id": "a0000000-0000-4000-8000-000000000001",
+      "name": "Notification nouveau lead",
+      "trigger_type": "lead_created",
+      "action_type": "notify_staff",
+      "channel_type": null,
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000002",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    },
+    {
+      "id": "b0000000-0000-4000-8000-000000007201",
+      "business_id": "b0000000-0000-4000-8000-000000000001",
+      "name": "Relance conversation inactive",
+      "trigger_type": "conversation_idle",
+      "action_type": "send_follow_up",
+      "channel_type": "whatsapp",
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000005",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    },
+    {
+      "id": "b0000000-0000-4000-8000-000000007202",
+      "business_id": "b0000000-0000-4000-8000-000000000001",
+      "name": "Notification nouveau lead",
+      "trigger_type": "lead_created",
+      "action_type": "notify_staff",
+      "channel_type": null,
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000005",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    },
+    {
+      "id": "c0000000-0000-4000-8000-000000007201",
+      "business_id": "c0000000-0000-4000-8000-000000000001",
+      "name": "Relance conversation inactive",
+      "trigger_type": "conversation_idle",
+      "action_type": "send_follow_up",
+      "channel_type": "whatsapp",
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000007",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    },
+    {
+      "id": "c0000000-0000-4000-8000-000000007202",
+      "business_id": "c0000000-0000-4000-8000-000000000001",
+      "name": "Notification nouveau lead",
+      "trigger_type": "lead_created",
+      "action_type": "notify_staff",
+      "channel_type": null,
+      "status": "active",
+      "template_key": "sample_v1",
+      "config": {
+        "sample": true
+      },
+      "last_run_at": "2026-12-05T08:00:00+00:00",
+      "created_by": "e0000000-0000-4000-8000-000000000007",
+      "metadata": {
+        "sample": true
+      },
+      "created_at": "2026-03-10T09:00:00+00:00",
+      "updated_at": "2026-03-10T09:00:00+00:00"
+    }
+  ]
+}

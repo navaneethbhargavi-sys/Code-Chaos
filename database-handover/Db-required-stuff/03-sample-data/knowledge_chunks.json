@@ -1,0 +1,506 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000005100",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005001",
+    "chunk_index": 0,
+    "content": "Livraison partout au Maroc en 24-72h. Frais fixes 20 MAD, gratuits dès 500 MAD. Paiement à la livraison (COD). Retours sous 14 jours si le produit n'a pas été porté, étiquette présente.",
+    "token_count": 32,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005101",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005001",
+    "chunk_index": 1,
+    "content": "Livraison partout au Maroc en 24-72h. Frais fixes 20 MAD, gratuits dès 500 MAD. Paiement à la livraison (COD). Retours sous 14 jours si le produit n'a pas été porté, étiquette présente. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 44,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005102",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005001",
+    "chunk_index": 2,
+    "content": "Rappel: Livraison partout au Maroc en 24-72h.",
+    "token_count": 7,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005110",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005002",
+    "chunk_index": 0,
+    "content": "Nos tailles correspondent aux standards européens. Pour les robes, prenez votre taille habituelle. En cas de doute entre deux tailles, choisissez la plus grande.",
+    "token_count": 24,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005111",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005002",
+    "chunk_index": 1,
+    "content": "Nos tailles correspondent aux standards européens. Pour les robes, prenez votre taille habituelle. En cas de doute entre deux tailles, choisissez la plus grande. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 36,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005112",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005002",
+    "chunk_index": 2,
+    "content": "Rappel: Nos tailles correspondent aux standards européens.",
+    "token_count": 7,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005120",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005003",
+    "chunk_index": 0,
+    "content": "Nous acceptons le paiement à la livraison en espèces. Un acompte peut être demandé pour les commandes supérieures à 800 MAD.",
+    "token_count": 21,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005121",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005003",
+    "chunk_index": 1,
+    "content": "Nous acceptons le paiement à la livraison en espèces. Un acompte peut être demandé pour les commandes supérieures à 800 MAD. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 33,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005122",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005003",
+    "chunk_index": 2,
+    "content": "Rappel: Nous acceptons le paiement à la livraison en espèces.",
+    "token_count": 10,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005130",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005004",
+    "chunk_index": 0,
+    "content": "Laver à 30 degrés, sécher à l'air libre. Ne pas repasser directement sur les imprimés.",
+    "token_count": 15,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005131",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005004",
+    "chunk_index": 1,
+    "content": "Laver à 30 degrés, sécher à l'air libre. Ne pas repasser directement sur les imprimés. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 27,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000005132",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "document_id": "a0000000-0000-4000-8000-000000005004",
+    "chunk_index": 2,
+    "content": "Rappel: Laver à 30 degrés, sécher à l'air libre.",
+    "token_count": 9,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005100",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005001",
+    "chunk_index": 0,
+    "content": "Garantie 12 mois sur les appareils électroniques. Retours sous 14 jours si le produit est intact et complet.",
+    "token_count": 18,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005101",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005001",
+    "chunk_index": 1,
+    "content": "Garantie 12 mois sur les appareils électroniques. Retours sous 14 jours si le produit est intact et complet. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 30,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005102",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005001",
+    "chunk_index": 2,
+    "content": "Rappel: Garantie 12 mois sur les appareils électroniques.",
+    "token_count": 8,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005110",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005002",
+    "chunk_index": 0,
+    "content": "Livraison 24-72h. L'installation de base (connexion Bluetooth) est incluse par téléphone.",
+    "token_count": 11,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005111",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005002",
+    "chunk_index": 1,
+    "content": "Livraison 24-72h. L'installation de base (connexion Bluetooth) est incluse par téléphone. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 23,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005112",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005002",
+    "chunk_index": 2,
+    "content": "Rappel: Livraison 24-72h.",
+    "token_count": 3,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005120",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005003",
+    "chunk_index": 0,
+    "content": "Si votre casque ne s'associe pas, maintenez le bouton power 5 secondes puis réessayez. Contactez le support si le problème persiste.",
+    "token_count": 21,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005121",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005003",
+    "chunk_index": 1,
+    "content": "Si votre casque ne s'associe pas, maintenez le bouton power 5 secondes puis réessayez. Contactez le support si le problème persiste. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 33,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005122",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005003",
+    "chunk_index": 2,
+    "content": "Rappel: Si votre casque ne s'associe pas, maintenez le bouton power 5 secondes puis réessayez.",
+    "token_count": 15,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005130",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005004",
+    "chunk_index": 0,
+    "content": "Un échange est possible sous 7 jours pour un modèle équivalent, facture requise.",
+    "token_count": 13,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005131",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005004",
+    "chunk_index": 1,
+    "content": "Un échange est possible sous 7 jours pour un modèle équivalent, facture requise. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 25,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000005132",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "document_id": "b0000000-0000-4000-8000-000000005004",
+    "chunk_index": 2,
+    "content": "Rappel: Un échange est possible sous 7 jours pour un modèle équivalent, facture requise.",
+    "token_count": 14,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005100",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005001",
+    "chunk_index": 0,
+    "content": "Services du salon : coupe à partir de 150 MAD, coloration à partir de 400 MAD, soin visage 250 MAD, pose vernis gel 180 MAD. Rendez-vous par WhatsApp ou téléphone. (Prestations fictives — extension rendez-vous non encore approuvée.)",
+    "token_count": 38,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005101",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005001",
+    "chunk_index": 1,
+    "content": "Services du salon : coupe à partir de 150 MAD, coloration à partir de 400 MAD, soin visage 250 MAD, pose vernis gel 180 MAD. Rendez-vous par WhatsApp ou téléphone. (Prestations fictives — extension rendez-vous non encore approuvée.) (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 50,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005102",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005001",
+    "chunk_index": 2,
+    "content": "Rappel: Services du salon : coupe à partir de 150 MAD, coloration à partir de 400 MAD, soin visage 250 MAD, pose vernis gel 180 MAD.",
+    "token_count": 26,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005110",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005002",
+    "chunk_index": 0,
+    "content": "Annulation gratuite jusqu'à 2 heures avant le rendez-vous. En cas de retard supérieur à 15 minutes, le rendez-vous peut être reporté.",
+    "token_count": 21,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005111",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005002",
+    "chunk_index": 1,
+    "content": "Annulation gratuite jusqu'à 2 heures avant le rendez-vous. En cas de retard supérieur à 15 minutes, le rendez-vous peut être reporté. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 33,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005112",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005002",
+    "chunk_index": 2,
+    "content": "Rappel: Annulation gratuite jusqu'à 2 heures avant le rendez-vous.",
+    "token_count": 9,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005120",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005003",
+    "chunk_index": 0,
+    "content": "Après une coloration, utilisez un shampoing sans sulfate et un masque nourrissant une fois par semaine.",
+    "token_count": 16,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005121",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005003",
+    "chunk_index": 1,
+    "content": "Après une coloration, utilisez un shampoing sans sulfate et un masque nourrissant une fois par semaine. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 28,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005122",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005003",
+    "chunk_index": 2,
+    "content": "Rappel: Après une coloration, utilisez un shampoing sans sulfate et un masque nourrissant une fois par semaine.",
+    "token_count": 17,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005130",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005004",
+    "chunk_index": 0,
+    "content": "Nous sommes ouverts du lundi au samedi, fermés le dimanche. Le paiement est accepté sur place, espèces et carte.",
+    "token_count": 19,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005131",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005004",
+    "chunk_index": 1,
+    "content": "Nous sommes ouverts du lundi au samedi, fermés le dimanche. Le paiement est accepté sur place, espèces et carte. (suite) Pour toute question, contactez l'équipe via WhatsApp pendant les horaires d'ouverture.",
+    "token_count": 31,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000005132",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "document_id": "c0000000-0000-4000-8000-000000005004",
+    "chunk_index": 2,
+    "content": "Rappel: Nous sommes ouverts du lundi au samedi, fermés le dimanche.",
+    "token_count": 11,
+    "embedding": null,
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-03-05T09:00:00+00:00",
+    "updated_at": "2026-03-05T09:00:00+00:00"
+  }
+]

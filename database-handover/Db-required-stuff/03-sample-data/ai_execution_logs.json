@@ -1,0 +1,938 @@
+[
+  {
+    "id": "a0000000-0000-4000-8000-000000006501",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "action": "search_products",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 0
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 800,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006502",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001003",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 1
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 840,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:01:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006503",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001005",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "action": "handoff_to_human",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 2
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 880,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:02:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006504",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001007",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 3
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 920,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-04T10:03:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006505",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001009",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 4
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 960,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-05T10:04:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006506",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001011",
+    "conversation_id": "a0000000-0000-4000-8000-000000003006",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 5
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1000,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003006",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-06T10:05:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006507",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001013",
+    "conversation_id": "a0000000-0000-4000-8000-000000003007",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 6
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1040,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003007",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-07T10:06:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006508",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001001",
+    "conversation_id": "a0000000-0000-4000-8000-000000003001",
+    "action": "handoff_to_human",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 7
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 1080,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-08T10:07:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006509",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001003",
+    "conversation_id": "a0000000-0000-4000-8000-000000003002",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 8
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1120,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-09T10:08:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006510",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001005",
+    "conversation_id": "a0000000-0000-4000-8000-000000003003",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 9
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1160,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:09:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006511",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001007",
+    "conversation_id": "a0000000-0000-4000-8000-000000003004",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 10
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1200,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:10:00+00:00"
+  },
+  {
+    "id": "a0000000-0000-4000-8000-000000006512",
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "a0000000-0000-4000-8000-000000001009",
+    "conversation_id": "a0000000-0000-4000-8000-000000003005",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 11
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1240,
+    "reference_type": "conversation",
+    "reference_id": "a0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:11:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006501",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "action": "search_products",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 0
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 800,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006502",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001003",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 1
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 840,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:01:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006503",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001005",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "action": "handoff_to_human",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 2
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 880,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:02:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006504",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001007",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 3
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 920,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-04T10:03:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006505",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001009",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 4
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 960,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-05T10:04:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006506",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001011",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 5
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1000,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003006",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-06T10:05:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006507",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001001",
+    "conversation_id": "b0000000-0000-4000-8000-000000003001",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 6
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1040,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-07T10:06:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006508",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001003",
+    "conversation_id": "b0000000-0000-4000-8000-000000003002",
+    "action": "handoff_to_human",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 7
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 1080,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-08T10:07:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006509",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001005",
+    "conversation_id": "b0000000-0000-4000-8000-000000003003",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 8
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1120,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-09T10:08:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006510",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001007",
+    "conversation_id": "b0000000-0000-4000-8000-000000003004",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 9
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1160,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:09:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006511",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001009",
+    "conversation_id": "b0000000-0000-4000-8000-000000003005",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 10
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1200,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:10:00+00:00"
+  },
+  {
+    "id": "b0000000-0000-4000-8000-000000006512",
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "b0000000-0000-4000-8000-000000001011",
+    "conversation_id": "b0000000-0000-4000-8000-000000003006",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 11
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1240,
+    "reference_type": "conversation",
+    "reference_id": "b0000000-0000-4000-8000-000000003006",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:11:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006501",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "action": "search_products",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 0
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 800,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006502",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001003",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 1
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 840,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:01:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006503",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001005",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "action": "handoff_to_human",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 2
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 880,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:02:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006504",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001007",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 3
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 920,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-04T10:03:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006505",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001009",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 4
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 960,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-05T10:04:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006506",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 5
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1000,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-06T10:05:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006507",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001003",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 6
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1040,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-07T10:06:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006508",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001005",
+    "conversation_id": "c0000000-0000-4000-8000-000000003003",
+    "action": "handoff_to_human",
+    "status": "failed",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 7
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": "Sample simulated failure",
+    "duration_ms": 1080,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003003",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-08T10:07:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006509",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001007",
+    "conversation_id": "c0000000-0000-4000-8000-000000003004",
+    "action": "get_product_price",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 8
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1120,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003004",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-09T10:08:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006510",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001009",
+    "conversation_id": "c0000000-0000-4000-8000-000000003005",
+    "action": "create_lead",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 9
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1160,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003005",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-01T10:09:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006511",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001001",
+    "conversation_id": "c0000000-0000-4000-8000-000000003001",
+    "action": "search_products",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 10
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1200,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003001",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-02T10:10:00+00:00"
+  },
+  {
+    "id": "c0000000-0000-4000-8000-000000006512",
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "actor_type": "ai",
+    "actor_user_id": null,
+    "customer_id": "c0000000-0000-4000-8000-000000001003",
+    "conversation_id": "c0000000-0000-4000-8000-000000003002",
+    "action": "create_order_draft",
+    "status": "success",
+    "model": "gpt-4o-mini (sample)",
+    "tool_input": {
+      "sample": true,
+      "index": 11
+    },
+    "tool_output": {
+      "sample": true
+    },
+    "error_message": null,
+    "duration_ms": 1240,
+    "reference_type": "conversation",
+    "reference_id": "c0000000-0000-4000-8000-000000003002",
+    "metadata": {
+      "sample": true
+    },
+    "created_at": "2026-12-03T10:11:00+00:00"
+  }
+]

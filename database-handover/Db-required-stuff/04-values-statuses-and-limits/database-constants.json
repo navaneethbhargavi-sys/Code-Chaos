@@ -1,0 +1,525 @@
+{
+  "_meta": {
+    "generated_by": "database-handover/tools/build_handover.py",
+    "extraction_rule": "Only values enforced by a CHECK / function guard / inspected DEFAULT in saved migrations 00009-00026 (or live function bodies in 00026) are marked VERIFIED_IN_SAVED_MIGRATION. Values that live only in missing migrations 00001-00008 are marked UNVERIFIED_MISSING_00001_00008 or SAMPLE_ONLY.",
+    "live_verification": "Inspection bundle ran by the owner 2026-12-15 and drove Batch 2 (migrations 00025/00026, applied + verified); 673-row no-auth seed applied and verify_seed/test_rls Part 1 run 2026-12-16. Values sourced only from missing migrations 00001-00008 remain UNVERIFIED until a full pg_get_constraintdef diff or `supabase db pull` replaces Segment A.",
+    "custom_types": "None. No CREATE TYPE / ENUM exists in saved migrations; all domains are text + CHECK (or boolean/text[]). Fresh-DB baseline follows the same convention.",
+    "triggers": "None in saved migrations 00009-00026 (no CREATE TRIGGER). Any trigger from 00001-00008 or dashboard changes is UNVERIFIED — inspection v2 section 7 lists live triggers."
+  },
+  "supported_languages": {
+    "values": [
+      "en",
+      "fr",
+      "ar",
+      "darija"
+    ],
+    "source": "20261215000009_customers.sql:40 customers.preferred_language CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "en"
+  },
+  "business_status": {
+    "values": [
+      "active"
+    ],
+    "source": "No CHECK in saved migrations (businesses created in missing 00001-00008). 'active' observed in sample data; membership/storage code only ever tests memberships.status='active'.",
+    "verification": "UNVERIFIED_MISSING_00001_00008",
+    "notes": "Do NOT code against other business statuses (suspended/closed/...) until inspection v2 confirms the live CHECK."
+  },
+  "membership_roles": {
+    "values": [
+      "owner",
+      "admin",
+      "staff"
+    ],
+    "source": "Policy guards throughout 00009-00024; role hierarchy in 00026 update_membership; storage policies 00018. Column CHECK itself is in missing 00001-00008.",
+    "verification": "VERIFIED_BY_FUNCTION_AND_POLICY_CODE",
+    "default": "staff (assumed; insert via create_business/accept_invitation always sets role explicitly)"
+  },
+  "membership_statuses": {
+    "values": [
+      "active",
+      "removed"
+    ],
+    "source": "00018 storage policies test status='active'; 00026 update_membership sets/checks 'removed' and 'active'. Column CHECK in missing 00001-00008.",
+    "verification": "VERIFIED_BY_FUNCTION_AND_POLICY_CODE",
+    "default": "active",
+    "notes": "Other statuses (e.g. suspended/invited) are neither proven nor disproven — UNVERIFIED until inspection."
+  },
+  "invitation_statuses": {
+    "values": [
+      "pending",
+      "accepted",
+      "revoked"
+    ],
+    "source": "00026 accept_invitation requires 'pending' then sets 'accepted'; revoke_invitation sets 'revoked'. Expiry is computed from expires_at, not a stored 'expired' status (proven false for any other stored value).",
+    "verification": "VERIFIED_BY_FUNCTION_CODE",
+    "default": "pending"
+  },
+  "invitation_roles": {
+    "values": [
+      "staff",
+      "admin"
+    ],
+    "source": "00026 invite_member default 'staff'; sample data uses staff+admin. Whether role='owner' invitations are CHECK-legal is unverified (missing 00001-00008); update_membership forbids demoting owners, so owner invites are likely rejected by CHECK or function intent — confirm live.",
+    "verification": "PARTIALLY_VERIFIED"
+  },
+  "product_availability": {
+    "values": [
+      "is_available=true|false",
+      "is_archived=true|false"
+    ],
+    "source": "00011 create_order rejects NOT is_available OR is_archived; products has no status enum. Defaults inferred (missing 00007): true/false.",
+    "verification": "VERIFIED_FIELDS_UNVERIFIED_DEFAULTS"
+  },
+  "inventory_movement_reasons": {
+    "values": [
+      "sale",
+      "restock",
+      "return"
+    ],
+    "source": "00011 writes 'sale' (header: inventory CHECK exists since Step 2.2); 00012 writes 'restock' on cancel and 'return' on return. Full Step-2.2 CHECK list is in missing 00008.",
+    "verification": "VERIFIED_MINIMUM_UNVERIFIED_FULL_LIST",
+    "notes": "Sample data uses only sale/restock/seed_stock rows. Do not assume 'adjustment'/'purchase' are legal until inspection confirms the CHECK."
+  },
+  "inventory_reference_types": {
+    "values": [
+      "order"
+    ],
+    "source": "00011/00012 write reference_type='order' with reference_id=order id. Column is free text (no CHECK proven); sample 'seed_stock' is SAMPLE_ONLY.",
+    "verification": "VERIFIED_MINIMUM_FREE_TEXT"
+  },
+  "inventory_movement_shape": {
+    "values": [
+      "exactly one of product_id / variant_id non-null"
+    ],
+    "source": "docs/database-progress.md Step 2.2 (migration 00008, missing file); create_order always inserts product_id NULL + variant_id.",
+    "verification": "UNVERIFIED_MISSING_00008"
+  },
+  "customer_preferred_languages": {
+    "values": [
+      "en",
+      "fr",
+      "ar",
+      "darija"
+    ],
+    "source": "00009:40 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "en"
+  },
+  "customer_consent_purposes": {
+    "values": [
+      "marketing",
+      "transactional",
+      "analytics",
+      "ai_processing"
+    ],
+    "source": "00009:148 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "customer_consent_statuses": {
+    "values": [
+      "granted",
+      "revoked",
+      "pending"
+    ],
+    "source": "00009:149 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "granted"
+  },
+  "customer_consent_sources": {
+    "values": [
+      "customer_action",
+      "webhook",
+      "manual",
+      "import"
+    ],
+    "source": "00009:150 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "communication_channels": {
+    "values": [
+      "whatsapp",
+      "instagram",
+      "messenger",
+      "web"
+    ],
+    "source": "channel_type CHECK: 00009 channel identities, 00013 conversations/messages, 00014 follow_ups; automations.channel_type nullable same set (00024:32).",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "order_statuses": {
+    "values": [
+      "draft",
+      "confirmed",
+      "processing",
+      "shipped",
+      "delivered",
+      "cancelled",
+      "returned"
+    ],
+    "source": "00010:62 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "draft"
+  },
+  "order_status_transitions": {
+    "draft": [
+      "confirmed",
+      "cancelled"
+    ],
+    "confirmed": [
+      "processing",
+      "cancelled"
+    ],
+    "processing": [
+      "shipped",
+      "cancelled"
+    ],
+    "shipped": [
+      "delivered",
+      "returned"
+    ],
+    "delivered": [
+      "returned"
+    ],
+    "cancelled": [],
+    "returned": [],
+    "_source": "20261215000012_order_status_transitions.sql:78-83; same-status retry is a no-op (idempotent, never double-restocks). cancelled/returned restock variant lines.",
+    "_verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "payment_methods": {
+    "values": [
+      "cash_on_delivery",
+      "prepaid",
+      "online"
+    ],
+    "source": "00010:69 CHECK; re-validated in 00011 create_order",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "cash_on_delivery"
+  },
+  "conversation_statuses": {
+    "values": [
+      "open",
+      "pending",
+      "resolved",
+      "closed"
+    ],
+    "source": "00013:45 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "open"
+  },
+  "message_directions": {
+    "values": [
+      "inbound",
+      "outbound"
+    ],
+    "source": "00013:105 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "message_sender_types": {
+    "values": [
+      "customer",
+      "staff",
+      "ai",
+      "system"
+    ],
+    "source": "00013:106 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "message_direction_sender_rule": {
+    "values": [
+      "inbound <=> sender_type='customer'",
+      "outbound <=> sender_type IN ('staff','ai','system')"
+    ],
+    "source": "00013:120-123 CHECK (direction,sender_type)",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "message_types": {
+    "values": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "document",
+      "other"
+    ],
+    "source": "00013:109 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "text"
+  },
+  "message_statuses": {
+    "values": [
+      "received",
+      "sent",
+      "delivered",
+      "read",
+      "failed"
+    ],
+    "source": "00013:113 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "received"
+  },
+  "lead_statuses": {
+    "values": [
+      "new",
+      "contacted",
+      "interested",
+      "qualified",
+      "converted",
+      "lost"
+    ],
+    "source": "00014:45 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "new",
+    "notes": "Open statuses for the one-open-lead-per-customer unique index: new/contacted/interested/qualified (00014:68-71)."
+  },
+  "lead_sources": {
+    "values": [
+      "whatsapp",
+      "instagram",
+      "messenger",
+      "web",
+      "manual",
+      "import",
+      "ai"
+    ],
+    "source": "00014:42 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "follow_up_statuses": {
+    "values": [
+      "pending",
+      "sent",
+      "cancelled",
+      "failed",
+      "skipped_no_consent"
+    ],
+    "source": "00014:111 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "pending",
+    "notes": "'skipped_no_consent' is the recorded consent-gate outcome (Guide 4.9); consent_checked_at records when the check ran."
+  },
+  "knowledge_document_types": {
+    "values": [
+      "faq",
+      "manual",
+      "pdf",
+      "other"
+    ],
+    "source": "00015:28 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "manual"
+  },
+  "knowledge_processing_statuses": {
+    "values": [
+      "pending",
+      "processing",
+      "ready",
+      "failed"
+    ],
+    "source": "00015:33 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "pending",
+    "notes": "Only 'ready' documents are searchable via search_knowledge_chunks (00016)."
+  },
+  "ai_execution_statuses": {
+    "values": [
+      "success",
+      "failed",
+      "pending"
+    ],
+    "source": "00017:28 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "success"
+  },
+  "ai_execution_actor_types": {
+    "values": [
+      "ai",
+      "staff",
+      "system",
+      "customer"
+    ],
+    "source": "00017:24 CHECK (ai_execution_logs.actor_type)",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "audit_actor_types": {
+    "values": [
+      "user",
+      "ai",
+      "system",
+      "webhook"
+    ],
+    "source": "20261215000021_audit_logs.sql:24 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "audit_actor_roles": {
+    "values": [
+      "owner",
+      "admin",
+      "staff",
+      null
+    ],
+    "source": "00021:25 CHECK (actor_role IS NULL OR IN (...)) — snapshot of role at action time",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "integration_types": {
+    "values": [
+      "whatsapp",
+      "instagram",
+      "messenger",
+      "web",
+      "other"
+    ],
+    "source": "00019:27 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "integration_statuses": {
+    "values": [
+      "connected",
+      "disconnected",
+      "error",
+      "pending"
+    ],
+    "source": "00019:32 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "disconnected"
+  },
+  "webhook_event_statuses": {
+    "values": [
+      "received",
+      "processing",
+      "processed",
+      "failed",
+      "ignored"
+    ],
+    "source": "00020:30 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "received"
+  },
+  "subscription_statuses": {
+    "values": [
+      "trialing",
+      "active",
+      "past_due",
+      "cancelled",
+      "expired"
+    ],
+    "source": "00022:62 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "trialing",
+    "notes": "Current-subscription partial unique covers trialing/active/past_due (00022:78-80)."
+  },
+  "usage_metrics": {
+    "values": [
+      "ai_messages",
+      "input_tokens",
+      "output_tokens",
+      "total_tokens",
+      "knowledge_documents",
+      "team_members",
+      "products",
+      "customers",
+      "channels",
+      "storage_bytes",
+      "automation_runs"
+    ],
+    "source": "00023:24-28 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "usage_record_sources": {
+    "values": [
+      "rollup",
+      "manual",
+      "provider"
+    ],
+    "source": "00023:32 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "rollup"
+  },
+  "automation_triggers": {
+    "values": [
+      "scheduled",
+      "lead_created",
+      "conversation_idle",
+      "order_status_changed",
+      "manual"
+    ],
+    "source": "00024:26-28 CHECK (automations) and 00024:79-81 (automation_runs.trigger_type, denormalized copy)",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "automation_actions": {
+    "values": [
+      "send_follow_up",
+      "create_follow_up",
+      "notify_staff",
+      "webhook"
+    ],
+    "source": "00024:29-31 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "automation_statuses": {
+    "values": [
+      "draft",
+      "active",
+      "paused",
+      "archived"
+    ],
+    "source": "00024:35-36 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "draft"
+  },
+  "automation_run_statuses": {
+    "values": [
+      "pending",
+      "running",
+      "success",
+      "failed",
+      "skipped"
+    ],
+    "source": "00024:83-84 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION",
+    "default": "pending"
+  },
+  "notification_types": {
+    "values": [
+      "order_created",
+      "order_confirmed",
+      "order_cancelled",
+      "handoff_requested",
+      "lead_created",
+      "follow_up_failed",
+      "system",
+      "other"
+    ],
+    "source": "00024:126-129 CHECK",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "currencies": {
+    "values": [
+      "any 3-character code (char_length(currency)=3)"
+    ],
+    "source": "00010 orders/order_items, 00022 plans; default 'MAD'. ai_model_usage.cost_currency default 'USD' (00017:74). No ISO CHECK list exists.",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  },
+  "permitted_ai_capabilities": {
+    "values": [
+      "search_products",
+      "get_product_details",
+      "check_stock",
+      "get_product_price",
+      "search_knowledge_base",
+      "create_order_draft",
+      "create_lead",
+      "schedule_followup",
+      "handoff_to_human"
+    ],
+    "source": "assistant_settings.permitted_capabilities text[] DEFAULT from live inspection reported in database/docs/database-security-review.md item 6; identical in all 3 sample rows. NO CHECK constraint on array elements was found in saved migrations (column created in missing 00005) — membership is enforced by application/AI layer, not proven by DB.",
+    "verification": "LIVE_INSPECTED_2026_12_15_DB_CHECK_UNVERIFIED",
+    "notes": "Adding a capability string needs no migration (text[] unchecked as far as proven); removing/changing one is an app-level contract change."
+  },
+  "money": {
+    "values": [
+      "integer centimes in bigint; never float"
+    ],
+    "source": "00010/00022 *_centimes bigint CHECK >= 0; order_items CHECK line_total = quantity * unit_price (00010:136).",
+    "verification": "VERIFIED_IN_SAVED_MIGRATION"
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "business_id": "a0000000-0000-4000-8000-000000000001",
+    "assistant_name": "Sara",
+    "personality": "helpful and professional",
+    "supported_languages": [
+      "en",
+      "fr",
+      "ar",
+      "darija"
+    ],
+    "permitted_capabilities": [
+      "search_products",
+      "get_product_details",
+      "check_stock",
+      "get_product_price",
+      "search_knowledge_base",
+      "create_order_draft",
+      "create_lead",
+      "schedule_followup",
+      "handoff_to_human"
+    ],
+    "handoff_rules": {
+      "technical_issue": true,
+      "angry_customer": true
+    },
+    "automation_enabled": true,
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  },
+  {
+    "business_id": "b0000000-0000-4000-8000-000000000001",
+    "assistant_name": "Adam",
+    "personality": "helpful and professional",
+    "supported_languages": [
+      "en",
+      "fr",
+      "ar",
+      "darija"
+    ],
+    "permitted_capabilities": [
+      "search_products",
+      "get_product_details",
+      "check_stock",
+      "get_product_price",
+      "search_knowledge_base",
+      "create_order_draft",
+      "create_lead",
+      "schedule_followup",
+      "handoff_to_human"
+    ],
+    "handoff_rules": {
+      "technical_issue": true,
+      "angry_customer": true
+    },
+    "automation_enabled": true,
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  },
+  {
+    "business_id": "c0000000-0000-4000-8000-000000000001",
+    "assistant_name": "Nour",
+    "personality": "helpful and professional",
+    "supported_languages": [
+      "en",
+      "fr",
+      "ar",
+      "darija"
+    ],
+    "permitted_capabilities": [
+      "search_products",
+      "get_product_details",
+      "check_stock",
+      "get_product_price",
+      "search_knowledge_base",
+      "create_order_draft",
+      "create_lead",
+      "schedule_followup",
+      "handoff_to_human"
+    ],
+    "handoff_rules": {
+      "technical_issue": true,
+      "angry_customer": true
+    },
+    "automation_enabled": true,
+    "created_at": "2026-01-06T09:00:00+00:00",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  }
+]
