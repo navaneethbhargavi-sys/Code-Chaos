@@ -318,11 +318,11 @@ AVAILABILITY = {
     "biz_mar_fashion": [(1,"09:00","19:00"),(2,"09:00","19:00"),(3,"09:00","19:00"),(4,"09:00","19:00"),(5,"09:00","19:00"),(6,"10:00","18:00")],
     "biz_mar_electron": [(1,"09:30","20:00"),(2,"09:30","20:00"),(3,"09:30","20:00"),(4,"09:30","20:00"),(5,"09:30","20:00"),(6,"10:00","19:00")],
     "biz_mar_salon": [(1,"09:00","19:00"),(2,"09:00","19:00"),(3,"09:00","19:00"),(4,"09:00","19:00"),(5,"09:00","17:00"),(6,"09:00","18:00")],
-    "biz_fra_rest": [(1,"11:30","14:30"),(2,"11:30","14:30"),(3,"11:30","14:30"),(4,"11:30","14:30"),(5,"11:30","14:30"),(6,"12:00","14:30"),(6,"19:00","23:00"),(7,"12:00","14:30"),(7,"19:00","23:00")],
+    "biz_fra_rest": [(1,"11:30","14:30"),(2,"11:30","14:30"),(3,"11:30","14:30"),(4,"11:30","14:30"),(5,"11:30","14:30"),(6,"12:00","14:30"),(6,"19:00","23:00"),(0,"12:00","14:30"),(0,"19:00","23:00")],
     "biz_fra_hotel": [(0,"00:00","23:59"),(1,"00:00","23:59"),(2,"00:00","23:59"),(3,"00:00","23:59"),(4,"00:00","23:59"),(5,"00:00","23:59"),(6,"00:00","23:59")],
-    "biz_ae_retail": [(1,"10:00","22:00"),(2,"10:00","22:00"),(3,"10:00","22:00"),(4,"10:00","22:00"),(5,"10:00","23:00"),(6,"10:00","23:00"),(7,"10:00","22:00")],
-    "biz_usa_clean": [(1,"08:00","18:00"),(2,"08:00","18:00"),(3,"08:00","18:00"),(4,"08:00","18:00"),(5,"08:00","18:00"),(6,"09:00","17:00"),(7,"09:00","17:00")],
-    "biz_egy_pharm": [(1,"09:00","21:00"),(2,"09:00","21:00"),(3,"09:00","21:00"),(4,"09:00","21:00"),(5,"09:00","21:00"),(6,"09:00","20:00"),(7,"09:00","14:00")],
+    "biz_ae_retail": [(1,"10:00","22:00"),(2,"10:00","22:00"),(3,"10:00","22:00"),(4,"10:00","22:00"),(5,"10:00","23:00"),(6,"10:00","23:00"),(0,"10:00","22:00")],
+    "biz_usa_clean": [(1,"08:00","18:00"),(2,"08:00","18:00"),(3,"08:00","18:00"),(4,"08:00","18:00"),(5,"08:00","18:00"),(6,"09:00","17:00"),(0,"09:00","17:00")],
+    "biz_egy_pharm": [(1,"09:00","21:00"),(2,"09:00","21:00"),(3,"09:00","21:00"),(4,"09:00","21:00"),(5,"09:00","21:00"),(6,"09:00","20:00"),(0,"09:00","14:00")],
 }
 
 EXCEPTIONS = {
@@ -336,7 +336,7 @@ EXCEPTIONS = {
         ("2026-12-25", True, None, None, "Fictional sample: closed Christmas Day"),
     ],
     "biz_fra_hotel": [
-        ("2026-12-24", False, None, None, "Fictional sample: fully booked, no availability"),
+        ("2026-12-24", True, None, None, "Fictional sample: fully booked, no availability"),
     ],
     "biz_usa_clean": [
         ("2026-12-25", True, None, None, "Fictional sample: holiday closure"),
@@ -356,7 +356,7 @@ for bid, (name, industry, country, currency, language, tz, desc) in BUSINESSES.i
     lines.append(
         f"INSERT INTO public.businesses (id, name, description, industry, status, default_currency, default_language, timezone, created_at, updated_at) "
         f"VALUES ('{uid(bid)}', {sql_str(name)}, {sql_str(desc)}, {sql_str(industry)}, 'active', {sql_str(currency)}, {sql_str(language)}, {sql_str(tz)}, '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-        f"ON CONFLICT (id) DO NOTHING;"
+        f"ON CONFLICT DO NOTHING;"
     )
 lines.append("")
 
@@ -369,7 +369,7 @@ for bid, addr_list in ADDRESSES.items():
         lines.append(
             f"INSERT INTO public.business_addresses (id, business_id, label, street, city, postal_code, country, region, phone, email, is_primary, created_at, updated_at) "
             f"VALUES ('{uid(f'addr_{addr_i}')}', '{uid(bid)}', {sql_str(a['label'])}, {sql_str(a['street'])}, {sql_str(a['city'])}, {sql_str(a['postal'])}, {sql_str(a['country'])}, {sql_str(a['region'])}, {sql_str(a['phone'])}, {sql_str(a['email'])}, {sql_str(a['is_primary'])}, '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -379,7 +379,7 @@ for bid, p in POLICIES.items():
     lines.append(
         f"INSERT INTO public.business_policies (business_id, timezone, booking_horizon_days, min_notice_minutes, cancellation_window_minutes, buffer_minutes, no_show_policy, return_window_days, refund_window_days, allow_reschedule, updated_at) "
         f"VALUES ('{uid(bid)}', {sql_str(p['timezone'])}, {p['horizon']}, {p['min_notice']}, {p['cancel']}, {p['buffer']}, {sql_str(p['no_show'])}, {p['ret']}, {p['ref']}, {sql_str(p['resched'])}, '2026-01-05T09:00:00+00:00') "
-        f"ON CONFLICT (business_id) DO NOTHING;"
+        f"ON CONFLICT DO NOTHING;"
     )
 lines.append("")
 
@@ -392,7 +392,7 @@ for bid, regions in DELIVERY_REGIONS.items():
         lines.append(
             f"INSERT INTO public.delivery_regions (id, business_id, name, cities, countries, delivery_fee_centimes, free_shipping_threshold_centimes, eta_min_hours, eta_max_hours, is_active, created_at, updated_at) "
             f"VALUES ('{uid(f'dr_{dr_i}')}', '{uid(bid)}', {sql_str(r['name'])}, {sql_arr(r['cities'])}, {sql_arr(r['countries'])}, {r['fee']}, {r['free']}, {r['min']}, {r['max']}, {sql_str(r['active'])}, '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -408,7 +408,7 @@ for bid, members in STAFF.items():
         lines.append(
             f"INSERT INTO public.memberships (id, business_id, user_id, role, status, joined_at, created_at, updated_at) "
             f"VALUES ('{mid}', '{uid(bid)}', '{uid(email)}', '{role}', 'active', '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (business_id, user_id) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -426,7 +426,7 @@ for bid, plist in PRODUCTS.items():
         lines.append(
             f"INSERT INTO public.products (id, business_id, name, description, sku, base_price_centimes, currency, is_available, is_archived, created_at, updated_at) "
             f"VALUES ('{pid}', '{uid(bid)}', {sql_str(name)}, {sql_str(desc)}, {sql_str(sku)}, {price}, {sql_str(cur)}, {sql_str(not archived)}, {sql_str(archived)}, '2026-01-10T10:00:00+00:00', '2026-01-10T10:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -463,7 +463,7 @@ for bid, pmap in VARIANTS.items():
                 lines.append(
                     f"INSERT INTO public.product_variants (id, business_id, product_id, sku, size, color, price_override_centimes, stock_quantity, is_available, created_at, updated_at) "
                     f"VALUES ('{uid(f'var_{var_counter}')}', '{uid(bid)}', '{pid}', {sql_str(sku)}, {sql_str(vname)}, NULL, {sql_str(final_price)}, {stock}, {sql_str(available)}, '2026-01-10T10:00:00+00:00', '2026-01-10T10:00:00+00:00') "
-                    f"ON CONFLICT (id) DO NOTHING;"
+                    f"ON CONFLICT DO NOTHING;"
                 )
 lines.append("")
 
@@ -478,8 +478,8 @@ for bid, slist in SERVICES.items():
         service_ids[(bid, name)] = sid
         lines.append(
             f"INSERT INTO public.services (id, business_id, name, description, category, duration_minutes, price_centimes, currency, is_active, created_at, updated_at) "
-            f"VALUES ('{sid}', '{uid(bid)}', {sql_str(name)}, {sql_str(desc)}, {sql_str(cat)}, {dur}, {price}, 'MAD', true, '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"VALUES ('{sid}', '{uid(bid)}', {sql_str(name)}, {sql_str(desc)}, {sql_str(cat)}, {dur}, {price}, {sql_str(BUSINESSES[bid][3])}, true, '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -497,8 +497,8 @@ for bid, svmap in SERVICE_VARIANTS.items():
             price = oprice if oprice is not None else "NULL"
             lines.append(
                 f"INSERT INTO public.service_variants (id, business_id, service_id, name, duration_minutes, price_centimes, currency, is_active, created_at, updated_at) "
-                f"VALUES ('{uid(f'sv_{sv_counter}')}', '{uid(bid)}', '{sid}', {sql_str(vname)}, {dur}, {price}, 'MAD', true, '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
-                f"ON CONFLICT (id) DO NOTHING;"
+                f"VALUES ('{uid(f'sv_{sv_counter}')}', '{uid(bid)}', '{sid}', {sql_str(vname)}, {dur}, {price}, {sql_str(BUSINESSES[bid][3])}, true, '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
+                f"ON CONFLICT DO NOTHING;"
             )
 lines.append("")
 
@@ -516,7 +516,7 @@ for bid, svc_assign in SERVICE_STAFF.items():
             lines.append(
                 f"INSERT INTO public.staff_services (business_id, user_id, service_id, is_primary, created_at) "
                 f"VALUES ('{uid(bid)}', '{uid(semail)}', '{sid}', true, '2026-01-15T09:00:00+00:00') "
-                f"ON CONFLICT (business_id, user_id, service_id) DO NOTHING;"
+                f"ON CONFLICT DO NOTHING;"
             )
 lines.append("")
 
@@ -529,7 +529,7 @@ for bid, rules in AVAILABILITY.items():
         lines.append(
             f"INSERT INTO public.availability_rules (id, business_id, user_id, weekday, starts_at, ends_at, is_active, created_at, updated_at) "
             f"VALUES ('{uid(f'ar_{ar_counter}')}', '{uid(bid)}', NULL, {wd}, {sql_str(st)}, {sql_str(en)}, true, '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (business_id, user_id, weekday, starts_at) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -542,7 +542,7 @@ for bid, ex_list in EXCEPTIONS.items():
         lines.append(
             f"INSERT INTO public.availability_exceptions (id, business_id, user_id, exception_date, is_closed, starts_at, ends_at, reason, created_at) "
             f"VALUES ('{uid(f'ae_{ae_counter}')}', '{uid(bid)}', NULL, {sql_str(d)}, {sql_str(closed)}, {sql_str(st)}, {sql_str(en)}, {sql_str(reason)}, '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (business_id, user_id, exception_date) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -559,7 +559,7 @@ for bid, clist in CUSTOMERS.items():
         lines.append(
             f"INSERT INTO public.customers (id, business_id, name, phone_e164, email, city, preferred_language, marketing_consent, consent_updated_at, notes, created_at, updated_at) "
             f"VALUES ('{cid}', '{uid(bid)}', {sql_str(c['name'])}, {sql_str(c['phone'])}, {sql_str(c['email'])}, {sql_str(c['city'])}, {sql_str(c['lang'])}, {sql_str(c['consent'])}, {consent_ts}, {sql_str('Cliente fictive (sample)')}, '2026-01-05T09:00:00+00:00', '2026-01-05T09:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -576,8 +576,8 @@ for bid, clist in CUSTOMERS.items():
         subtotal = total - 5000
         lines.append(
             f"INSERT INTO public.orders (id, business_id, customer_id, status, currency, subtotal_centimes, delivery_fee_centimes, discount_centimes, total_centimes, payment_method, delivery_address, delivery_city, notes, idempotency_key, created_at, updated_at) "
-            f"VALUES ('{oid}', '{uid(bid)}', '{customer_ids[(bid, cust_idx)]}', '{status}', 'MAD', {subtotal}, 5000, 0, {total}, 'cash_on_delivery', {sql_str('Adresse fictive (sample)')}, {sql_str(clist[j]['city'])}, {sql_str('Commande fictive (sample)')}, 'ord-sample-{bid}-{j+1}', '2026-02-0{j+1}T10:00:00+00:00', '2026-02-0{j+1}T10:00:00+00:00') "
-            f"ON CONFLICT (id) DO NOTHING;"
+            f"VALUES ('{oid}', '{uid(bid)}', '{customer_ids[(bid, cust_idx)]}', '{status}', {sql_str(BUSINESSES[bid][3])}, {subtotal}, 5000, 0, {total}, 'cash_on_delivery', {sql_str('Adresse fictive (sample)')}, {sql_str(clist[j]['city'])}, {sql_str('Commande fictive (sample)')}, 'ord-sample-{bid}-{j+1}', '2026-02-0{j+1}T10:00:00+00:00', '2026-02-0{j+1}T10:00:00+00:00') "
+            f"ON CONFLICT DO NOTHING;"
         )
 lines.append("")
 
@@ -616,8 +616,8 @@ for (bid, cust_idx, sname, semail, starts_at, status, source, note) in APPOINTME
     ends_at = (dt + timedelta(minutes=dur)).isoformat()
     lines.append(
         f"INSERT INTO public.appointments (id, business_id, customer_id, service_id, assigned_user_id, status, starts_at, ends_at, duration_minutes, price_centimes, currency, source, notes, idempotency_key, created_at, updated_at) "
-        f"VALUES ('{aid}', '{uid(bid)}', '{cid}', '{sid}', '{staff_uid}', '{status}', {sql_str(starts_at)}, {sql_str(ends_at)}, {dur}, {price}, 'MAD', '{source}', {sql_str(note)}, 'appt-sample-{appt_counter}', '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
-        f"ON CONFLICT (business_id, idempotency_key) DO NOTHING;"
+        f"VALUES ('{aid}', '{uid(bid)}', '{cid}', '{sid}', '{staff_uid}', '{status}', {sql_str(starts_at)}, {sql_str(ends_at)}, {dur}, {price}, {sql_str(BUSINESSES[bid][3])}, '{source}', {sql_str(note)}, 'appt-sample-{appt_counter}', '2026-01-15T09:00:00+00:00', '2026-01-15T09:00:00+00:00') "
+        f"ON CONFLICT DO NOTHING;"
     )
 lines.append("")
 
@@ -634,12 +634,99 @@ for (bid, cust_idx, sname, semail, starts_at, status, source, note) in APPOINTME
     lines.append(
         f"INSERT INTO public.appointment_status_history (id, business_id, appointment_id, from_status, to_status, reason, changed_by, created_at) "
         f"VALUES ('{uid(f'hist_{hist_counter}')}', '{uid(bid)}', '{aid}', NULL, '{status}', {sql_str(source)}, '{uid(semail)}', '2026-01-15T09:00:00+00:00') "
-        f"ON CONFLICT (id) DO NOTHING;"
+        f"ON CONFLICT DO NOTHING;"
     )
+lines.append("")
+
+# ---- 17. Customer channel identities ----
+lines.append("-- 17. Customer channel identities (WhatsApp links for conversations)")
+channel_counter = 0
+channel_identity_ids = {}  # (bid, cust_idx) -> id
+for bid, clist in CUSTOMERS.items():
+    for idx, c in enumerate(clist, start=1):
+        channel_counter += 1
+        chid = uid(f"chid_{bid}_{idx}")
+        channel_identity_ids[(bid, idx)] = chid
+        phone = c.get("phone")
+        name = c.get("name")
+        email = c.get("email")
+        # external_customer_id is NOT NULL; WhatsApp external ID is normally the
+        # phone, but fall back to email, then a deterministic placeholder, when
+        # the customer has no phone (so the row still satisfies NOT NULL + UNIQUE).
+        if phone:
+            external_id = phone
+        elif email:
+            external_id = email
+        else:
+            external_id = f"no-contact-{cid}"
+        lines.append(
+            f"INSERT INTO public.customer_channel_identities (id, business_id, customer_id, channel_type, external_customer_id, external_customer_name, created_at, updated_at) "
+            f"VALUES ('{chid}', '{uid(bid)}', '{customer_ids[(bid, idx)]}', 'whatsapp', {sql_str(external_id)}, {sql_str(name)}, '2026-03-01T10:00:00+00:00', '2026-03-01T10:00:00+00:00') "
+            f"ON CONFLICT DO NOTHING;"
+        )
+lines.append("")
+
+# ---- 18. Conversations ----
+lines.append("-- 18. Conversations (one per customer with channel identity)")
+conv_counter = 0
+conversation_ids = {}  # (bid, cust_idx) -> id
+conversation_statuses = ["open", "open", "resolved", "open", "open", "resolved", "open"]
+for bid, clist in CUSTOMERS.items():
+    for idx, c in enumerate(clist, start=1):
+        conv_counter += 1
+        covid = uid(f"conv_{bid}_{idx}")
+        conversation_ids[(bid, idx)] = covid
+        chid = channel_identity_ids.get((bid, idx))
+        status = conversation_statuses[(idx - 1) % len(conversation_statuses)]
+        # assigned_to is nullable and the testing schema has no users table, so we
+        # deliberately leave it NULL. (Some deployments add a users FK; a fake
+        # staff UUID would violate it.) Set to NULL rather than a non-existent user.
+        assigned_to = "NULL"
+        lines.append(
+            f"INSERT INTO public.conversations (id, business_id, customer_id, channel_identity_id, channel_type, external_conversation_id, status, assigned_to, ai_paused, last_message_at, metadata, created_at, updated_at) "
+            f"VALUES ('{covid}', '{uid(bid)}', '{customer_ids[(bid, idx)]}', '{chid}', 'whatsapp', {sql_str(f'sample.wa.{bid[-1]}.{idx:02d}')}, '{status}', {assigned_to}, false, '2026-12-01T12:00:00+00:00', {sql_str('{"sample": true}')}, '2026-11-20T10:00:00+00:00', '2026-12-01T12:00:00+00:00') "
+            f"ON CONFLICT DO NOTHING;"
+        )
+lines.append("")
+
+# ---- 19. Messages ----
+lines.append("-- 19. Messages (sample WhatsApp conversation threads)")
+msg_counter = 0
+for bid, clist in CUSTOMERS.items():
+    for idx, c in enumerate(clist, start=1):
+        covid = conversation_ids.get((bid, idx))
+        if not covid:
+            continue
+        customer_name = c.get("name", "Customer")
+        # 6 messages per conversation: inbound, ai, inbound, ai, inbound, staff
+        messages = [
+            ("inbound", "customer", f"Bonjour, je veux commander ce produit. Il est disponible ?", "received", None, None),
+            ("outbound", "ai", f"Bonjour {customer_name.split()[0]} ! Oui, il est en stock. La livraison est de 20 MAD, gratuite dès 500 MAD, paiement à la livraison.", "read", "2026-12-01T11:00:00+00:00", None),
+            ("inbound", "customer", "Parfait. Je confirme la commande, merci.", "received", None, None),
+            ("outbound", "ai", f"Commande enregistrée (brouillon) : Produit exemple. Un membre de l'équipe va vous confirmer par WhatsApp.", "read", "2026-12-01T11:00:00+00:00", None),
+            ("inbound", "customer", "Merci ! À très vite.", "received", None, None),
+            ("outbound", "staff", "Merci pour votre confiance, nous préparons votre commande avec soin.", "read", "2026-12-01T11:00:00+00:00", STAFF[bid][0][0] if STAFF.get(bid) else None),
+        ]
+        base_time = datetime.fromisoformat("2026-12-01T10:00:00+00:00")
+        for i, (direction, sender_type, body, status, read_at, staff_email) in enumerate(messages):
+            msg_counter += 1
+            mid = uid(f"msg_{msg_counter}")
+            channel_type = "whatsapp"
+            external_msg_id = f"sample.wamid.{bid[-1]}{idx:02d}{i+1:02d}"
+            # sent_by is nullable and the testing schema has no users table, so leave it
+            # NULL rather than a fake staff UUID (would violate any users FK).
+            sent_by = "NULL"
+            created_at = (base_time + timedelta(minutes=i*7)).isoformat()
+            lines.append(
+                f"INSERT INTO public.messages (id, business_id, conversation_id, channel_type, direction, sender_type, body, message_type, media_url, external_message_id, status, read_at, sent_by, metadata, created_at, updated_at) "
+                f"VALUES ('{mid}', '{uid(bid)}', '{covid}', '{channel_type}', '{direction}', '{sender_type}', {sql_str(body)}, 'text', NULL, {sql_str(external_msg_id)}, '{status}', {sql_str(read_at)}, {sent_by}, {sql_str('{"sample": true}')}, {sql_str(created_at)}, {sql_str(created_at)}) "
+                f"ON CONFLICT DO NOTHING;"
+            )
 lines.append("")
 
 lines.append("-- =====================================================================")
 lines.append("-- Seed complete. Run testdbstuff/tests/verify.sql to confirm counts.")
 lines.append("-- =====================================================================")
 
-print("\n".join(lines))
+with open("db/seed.sql", "w", encoding="utf-8") as f:
+    f.write("\n".join(lines))

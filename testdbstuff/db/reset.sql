@@ -1,53 +1,43 @@
 -- reset_testing_db.sql
--- Safe cleanup: removes ONLY the fictional testing data loaded by
--- seed_testing_data.sql, plus the testing extension tables. Does NOT
--- touch production tables or the original 33-table schema.
--- Re-runnable: every statement is guarded with IF EXISTS / WHERE idempotency.
--- Run in Supabase SQL Editor as postgres (bypasses RLS).
+-- Complete reset of the testdbstuff testing database.
+--
+-- !! SAFETY READ FIRST !!
+-- This script drops ALL 19 tables that schema/testing_extensions.sql creates.
+-- It is ONLY safe to run against the dedicated testdbstuff Supabase project
+-- (a fresh, empty project created for testing). DO NOT run it against
+-- production or any shared database that contains real data in these tables.
+-- CASCADE removes dependent FKs, policies, indexes, and constraints on these
+-- tables. Anything referencing these tables from OUTSIDE this schema will
+-- also be affected, so confirm you are on the testing project first.
+--
+-- What it does:
+--   1. Drops all 19 testing tables (CASCADE): businesses, customers,
+--      memberships, products, product_variants, orders, business_addresses,
+--      services, service_variants, staff_services, availability_rules,
+--      availability_exceptions, business_policies, delivery_regions,
+--      appointments, appointment_status_history, customer_channel_identities,
+--      conversations, messages
+--   2. Optionally drops the btree_gist extension (commented out by default)
+--
+-- What it does NOT do:
+--   - Does not touch any other schema/database
+--   - Does not drop citext or vector extensions (only btree_gist, and only if uncommented)
+--
+-- Re-runnable: every DROP uses IF EXISTS.
+-- After reset, re-run in order:
+--   1. schema/testing_extensions.sql
+--   2. db/seed.sql
+--   3. tests/verify.sql
+--
+-- To reset ONLY the data but keep tables (rarely needed): truncate each table
+-- or re-run seed.sql (it uses ON CONFLICT DO NOTHING and is idempotent).
 
--- 1. Delete testing rows in dependency order (children first)
-DELETE FROM public.appointment_status_history
-WHERE appointment_id IN (SELECT id FROM public.appointments WHERE notes LIKE '%Fictional sample%');
-
-DELETE FROM public.appointments
-WHERE notes LIKE '%Fictional sample%';
-
-DELETE FROM public.availability_exceptions
-WHERE reason LIKE '%Fictional sample%';
-
-DELETE FROM public.staff_services
-WHERE created_at = '2026-01-15T09:00:00+00:00';
-
-DELETE FROM public.service_variants
-WHERE created_at = '2026-01-15T09:00:00+00:00';
-
-DELETE FROM public.services
-WHERE created_at = '2026-01-15T09:00:00+00:00';
-
-DELETE FROM public.product_variants
-WHERE created_at = '2026-01-10T10:00:00+00:00';
-
-DELETE FROM public.products
-WHERE created_at = '2026-01-10T10:00:00+00:00';
-
-DELETE FROM public.delivery_regions
-WHERE created_at = '2026-01-05T09:00:00+00:00';
-
-DELETE FROM public.business_policies
-WHERE updated_at = '2026-01-05T09:00:00+00:00';
-
-DELETE FROM public.business_addresses
-WHERE created_at = '2026-01-05T09:00:00+00:00';
-
-DELETE FROM public.customers
-WHERE notes = 'Cliente fictive (sample)';
-
-DELETE FROM public.orders
-WHERE notes = 'Commande fictive (sample)';
-
--- 2. Drop the testing extension tables (cascade removes FKs/policies/indexes)
+-- 1. Drop all testing tables (cascade removes FKs/policies/indexes/constraints)
 DROP TABLE IF EXISTS public.appointment_status_history CASCADE;
 DROP TABLE IF EXISTS public.appointments CASCADE;
+DROP TABLE IF EXISTS public.messages CASCADE;
+DROP TABLE IF EXISTS public.conversations CASCADE;
+DROP TABLE IF EXISTS public.customer_channel_identities CASCADE;
 DROP TABLE IF EXISTS public.delivery_regions CASCADE;
 DROP TABLE IF EXISTS public.business_policies CASCADE;
 DROP TABLE IF EXISTS public.availability_exceptions CASCADE;
@@ -55,20 +45,16 @@ DROP TABLE IF EXISTS public.availability_rules CASCADE;
 DROP TABLE IF EXISTS public.staff_services CASCADE;
 DROP TABLE IF EXISTS public.service_variants CASCADE;
 DROP TABLE IF EXISTS public.services CASCADE;
+DROP TABLE IF EXISTS public.product_variants CASCADE;
+DROP TABLE IF EXISTS public.products CASCADE;
 DROP TABLE IF EXISTS public.business_addresses CASCADE;
+DROP TABLE IF EXISTS public.memberships CASCADE;
+DROP TABLE IF EXISTS public.customers CASCADE;
+DROP TABLE IF EXISTS public.orders CASCADE;
+DROP TABLE IF EXISTS public.businesses CASCADE;
 
--- 3. Remove delivery_region_id column from orders if present
-DO $$
-BEGIN
-    IF EXISTS (
-        SELECT 1 FROM information_schema.columns
-        WHERE table_schema = 'public' AND table_name = 'orders' AND column_name = 'delivery_region_id'
-    ) THEN
-        ALTER TABLE public.orders DROP COLUMN delivery_region_id;
-    END IF;
-END $$;
-
--- 4. Drop btree_gist extension if no longer needed (optional, safe)
+-- 2. Drop btree_gist extension if no longer needed (optional, safe)
 -- DROP EXTENSION IF EXISTS btree_gist;
 
--- Done. Testing database is clean; original schema intact.
+-- Done. The testing database is empty and back to its post-migration state.
+-- Re-run testing_extensions.sql -> seed.sql -> verify.sql to start over.

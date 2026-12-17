@@ -194,6 +194,7 @@ ALTER TABLE public.businesses ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.customers ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.memberships ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.products ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.product_variants ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.orders ENABLE ROW LEVEL SECURITY;
 
 -- ===== 0. PRIVATE SCHEMA + HELPERS =====
@@ -280,7 +281,7 @@ CREATE POLICY products_delete_admin ON public.products FOR DELETE TO authenticat
 -- Base table WRITE policies (businesses)
 DROP POLICY IF EXISTS businesses_insert_owner ON public.businesses;
 CREATE POLICY businesses_insert_owner ON public.businesses FOR INSERT TO authenticated
-    WITH CHECK (private.is_business_member(id));
+    WITH CHECK (true);
 DROP POLICY IF EXISTS businesses_update_member ON public.businesses;
 CREATE POLICY businesses_update_member ON public.businesses FOR UPDATE TO authenticated
     USING (private.current_user_role(id) IN ('owner','admin'))
@@ -514,9 +515,9 @@ CREATE TABLE IF NOT EXISTS public.appointments (
     CONSTRAINT appointments_service_fk FOREIGN KEY (business_id, service_id)
         REFERENCES public.services(business_id, id) ON DELETE RESTRICT,
     CONSTRAINT appointments_variant_fk FOREIGN KEY (business_id, service_id, service_variant_id)
-        REFERENCES public.service_variants(business_id, service_id, id) ON DELETE SET NULL,
+        REFERENCES public.service_variants(business_id, service_id, id) ON DELETE CASCADE,
     CONSTRAINT appointments_staff_fk FOREIGN KEY (business_id, assigned_user_id)
-        REFERENCES public.memberships(business_id, user_id) ON DELETE SET NULL
+        REFERENCES public.memberships(business_id, user_id) ON DELETE CASCADE
 );
 CREATE UNIQUE INDEX IF NOT EXISTS appointments_idempotency_partial_unique
     ON public.appointments (business_id, idempotency_key) WHERE idempotency_key IS NOT NULL;
@@ -557,6 +558,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON public.business_addresses,
     public.services, public.service_variants, public.delivery_regions TO authenticated;
 GRANT SELECT, INSERT, UPDATE, DELETE ON public.staff_services,
     public.availability_rules, public.availability_exceptions, public.business_policies TO authenticated;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.product_variants TO authenticated;
 GRANT SELECT, INSERT, UPDATE ON public.appointments TO authenticated;
 GRANT SELECT ON public.appointment_status_history TO authenticated;
 
@@ -581,6 +583,14 @@ CREATE POLICY service_variants_select_member ON public.service_variants FOR SELE
     USING (private.is_business_member(business_id));
 DROP POLICY IF EXISTS service_variants_write_staff ON public.service_variants;
 CREATE POLICY service_variants_write_staff ON public.service_variants FOR ALL TO authenticated
+    USING (private.current_user_role(business_id) IN ('owner','admin','staff'))
+    WITH CHECK (private.current_user_role(business_id) IN ('owner','admin','staff'));
+
+DROP POLICY IF EXISTS product_variants_select_member ON public.product_variants;
+CREATE POLICY product_variants_select_member ON public.product_variants FOR SELECT TO authenticated
+    USING (private.is_business_member(business_id));
+DROP POLICY IF EXISTS product_variants_write_staff ON public.product_variants;
+CREATE POLICY product_variants_write_staff ON public.product_variants FOR ALL TO authenticated
     USING (private.current_user_role(business_id) IN ('owner','admin','staff'))
     WITH CHECK (private.current_user_role(business_id) IN ('owner','admin','staff'));
 
@@ -642,7 +652,150 @@ DROP POLICY IF EXISTS appointment_status_history_select_member ON public.appoint
 CREATE POLICY appointment_status_history_select_member ON public.appointment_status_history FOR SELECT TO authenticated
     USING (private.is_business_member(business_id));
 
--- ===== 13. INDEXES =====
+-- ===== 13. CUSTOMER CHANNEL IDENTITIES =====
+CREATE TABLE IF NOT EXISTS public.customer_channel_identities (
+    id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    business_id uuid NOT NULL REFERENCES public.businesses(id) ON DELETE CASCADE,
+    customer_id uuid NOT NULL,
+    channel_type text NOT NULL CHECK (channel_type IN ('whatsapp', 'instagram', 'messenger', 'web')),
+    external_customer_id text NOT NULL,
+    external_customer_name text,
+    created_at timestamptz NOT NULL DEFAULT now(),
+    updated_at timestamptz NOT NULL DEFAULT now(),
+    CONSTRAINT customer_channel_identities_business_id_id_key UNIQUE (business_id, id),
+    UNIQUE (business_id, channel_type, external_customer_id),
+    FOREIGN KEY (business_id, customer_id)
+        REFERENCES public.customers (business_id, id) ON DELETE CASCADE
+);
+
+ALTER TABLE public.customer_channel_identities ENABLE ROW LEVEL SECURITY;
+
+GRANT SELECT, INSERT, UPDATE ON public.customer_channel_identities TO authenticated;
+
+DROP POLICY IF EXISTS channel_identities_select_member ON public.customer_channel_identities;
+CREATE POLICY channel_identities_select_member ON public.customer_channel_identities FOR SELECT TO authenticated
+    USING (private.is_business_member(business_id));
+
+DROP POLICY IF EXISTS channel_identities_insert_admin ON public.customer_channel_identities;
+CREATE POLICY channel_identities_insert_admin ON public.customer_channel_identities FOR INSERT TO authenticated
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin'));
+
+DROP POLICY IF EXISTS channel_identities_update_admin ON public.customer_channel_identities;
+CREATE POLICY channel_identities_update_admin ON public.customer_channel_identities FOR UPDATE TO authenticated
+    USING (private.current_user_role(business_id) IN ('owner', 'admin'))
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin'));
+
+-- ===== 14. CONVERSATIONS =====
+CREATE TABLE IF NOT EXISTS public.conversations (
+    id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    business_id uuid NOT NULL REFERENCES public.businesses(id) ON DELETE CASCADE,
+    customer_id uuid NOT NULL,
+    channel_identity_id uuid,
+    channel_type text NOT NULL CHECK (channel_type IN ('whatsapp', 'instagram', 'messenger', 'web')),
+    external_conversation_id text,
+    status text NOT NULL DEFAULT 'open'
+        CHECK (status IN ('open', 'pending', 'resolved', 'closed')),
+    assigned_to uuid,
+    ai_paused boolean NOT NULL DEFAULT false,
+    takeover_by uuid,
+    takeover_at timestamptz,
+    last_message_at timestamptz,
+    metadata jsonb DEFAULT '{}',
+    created_at timestamptz NOT NULL DEFAULT now(),
+    updated_at timestamptz NOT NULL DEFAULT now(),
+    CONSTRAINT conversations_business_id_id_key UNIQUE (business_id, id),
+    FOREIGN KEY (business_id, customer_id)
+        REFERENCES public.customers (business_id, id) ON DELETE RESTRICT,
+    FOREIGN KEY (business_id, customer_id, channel_identity_id)
+        REFERENCES public.customer_channel_identities (business_id, customer_id, id)
+        ON DELETE RESTRICT
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_conversations_external_unique
+    ON public.conversations (business_id, channel_type, external_conversation_id)
+    WHERE external_conversation_id IS NOT NULL;
+
+ALTER TABLE public.conversations ENABLE ROW LEVEL SECURITY;
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.conversations TO authenticated;
+
+DROP POLICY IF EXISTS conversations_select_member ON public.conversations;
+CREATE POLICY conversations_select_member ON public.conversations
+    FOR SELECT TO authenticated
+    USING (private.is_business_member(business_id));
+
+DROP POLICY IF EXISTS conversations_insert_member ON public.conversations;
+CREATE POLICY conversations_insert_member ON public.conversations
+    FOR INSERT TO authenticated
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'));
+
+DROP POLICY IF EXISTS conversations_update_member ON public.conversations;
+CREATE POLICY conversations_update_member ON public.conversations
+    FOR UPDATE TO authenticated
+    USING (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'))
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'));
+
+DROP POLICY IF EXISTS conversations_delete_admin ON public.conversations;
+CREATE POLICY conversations_delete_admin ON public.conversations
+    FOR DELETE TO authenticated
+    USING (private.current_user_role(business_id) IN ('owner', 'admin'));
+
+-- ===== 15. MESSAGES =====
+CREATE TABLE IF NOT EXISTS public.messages (
+    id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    business_id uuid NOT NULL REFERENCES public.businesses(id) ON DELETE CASCADE,
+    conversation_id uuid NOT NULL,
+    channel_type text NOT NULL CHECK (channel_type IN ('whatsapp', 'instagram', 'messenger', 'web')),
+    direction text NOT NULL CHECK (direction IN ('inbound', 'outbound')),
+    sender_type text NOT NULL CHECK (sender_type IN ('customer', 'staff', 'ai', 'system')),
+    body text,
+    message_type text NOT NULL DEFAULT 'text'
+        CHECK (message_type IN ('text', 'image', 'audio', 'video', 'document', 'other')),
+    media_url text,
+    external_message_id text,
+    status text NOT NULL DEFAULT 'received'
+        CHECK (status IN ('received', 'sent', 'delivered', 'read', 'failed')),
+    read_at timestamptz,
+    sent_by uuid,
+    metadata jsonb DEFAULT '{}',
+    created_at timestamptz NOT NULL DEFAULT now(),
+    updated_at timestamptz NOT NULL DEFAULT now(),
+    CONSTRAINT messages_business_id_id_key UNIQUE (business_id, id),
+    CHECK (
+        (direction = 'inbound' AND sender_type = 'customer')
+        OR (direction = 'outbound' AND sender_type IN ('staff', 'ai', 'system'))
+    ),
+    FOREIGN KEY (business_id, conversation_id)
+        REFERENCES public.conversations (business_id, id) ON DELETE CASCADE
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_messages_external_unique
+    ON public.messages (business_id, channel_type, external_message_id)
+    WHERE external_message_id IS NOT NULL;
+
+ALTER TABLE public.messages ENABLE ROW LEVEL SECURITY;
+
+GRANT SELECT, INSERT, UPDATE ON public.messages TO authenticated;
+
+DROP POLICY IF EXISTS messages_select_member ON public.messages;
+CREATE POLICY messages_select_member ON public.messages
+    FOR SELECT TO authenticated
+    USING (private.is_business_member(business_id));
+
+DROP POLICY IF EXISTS messages_insert_member ON public.messages;
+CREATE POLICY messages_insert_member ON public.messages
+    FOR INSERT TO authenticated
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'));
+
+DROP POLICY IF EXISTS messages_update_member ON public.messages;
+CREATE POLICY messages_update_member ON public.messages
+    FOR UPDATE TO authenticated
+    USING (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'))
+    WITH CHECK (private.current_user_role(business_id) IN ('owner', 'admin', 'staff'));
+
+-- No DELETE policy/grant: messages are append-only history.
+
+-- ===== 16. INDEXES =====
 CREATE INDEX IF NOT EXISTS idx_business_addresses_business_id ON public.business_addresses(business_id);
 CREATE INDEX IF NOT EXISTS idx_services_business_id ON public.services(business_id);
 CREATE INDEX IF NOT EXISTS idx_service_variants_business_service ON public.service_variants(business_id, service_id);
@@ -655,5 +808,15 @@ CREATE INDEX IF NOT EXISTS idx_appointments_business_status ON public.appointmen
 CREATE INDEX IF NOT EXISTS idx_appointments_customer ON public.appointments(business_id, customer_id);
 CREATE INDEX IF NOT EXISTS idx_appointments_staff_time ON public.appointments(business_id, assigned_user_id, starts_at);
 CREATE INDEX IF NOT EXISTS idx_appointment_status_history_appt ON public.appointment_status_history(business_id, appointment_id);
+CREATE INDEX IF NOT EXISTS idx_channel_identities_business_id ON public.customer_channel_identities(business_id);
+CREATE INDEX IF NOT EXISTS idx_channel_identities_customer_id ON public.customer_channel_identities(customer_id);
+CREATE INDEX IF NOT EXISTS idx_channel_identities_external ON public.customer_channel_identities(channel_type, external_customer_id);
+CREATE INDEX IF NOT EXISTS idx_conversations_business_id ON public.conversations(business_id);
+CREATE INDEX IF NOT EXISTS idx_conversations_customer_id ON public.conversations(business_id, customer_id);
+CREATE INDEX IF NOT EXISTS idx_conversations_status ON public.conversations(business_id, status);
+CREATE INDEX IF NOT EXISTS idx_conversations_last_message ON public.conversations(business_id, last_message_at DESC);
+CREATE INDEX IF NOT EXISTS idx_conversations_assigned_to ON public.conversations(business_id, assigned_to) WHERE assigned_to IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_messages_business_id ON public.messages(business_id);
+CREATE INDEX IF NOT EXISTS idx_messages_conversation_created ON public.messages(business_id, conversation_id, created_at);
 
 -- Done. Next: run testdbstuff/db/seed.sql to load fictional sample data.
