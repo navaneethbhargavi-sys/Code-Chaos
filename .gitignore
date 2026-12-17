@@ -36,3 +36,11 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Denver Python backend
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
