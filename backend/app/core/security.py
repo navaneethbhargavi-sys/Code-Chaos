@@ -23,9 +23,11 @@ async def get_current_user(
             detail="Authentication not configured",
         )
 
+    access_token = credentials.credentials
+
     headers = {
         "apikey": settings.SUPABASE_PUBLISHABLE_KEY,
-        "Authorization": f"Bearer {credentials.credentials}",
+        "Authorization": f"Bearer {access_token}",
     }
 
     try:
@@ -66,4 +68,7 @@ async def get_current_user(
             detail="Invalid authentication response",
         )
 
-    return user
+    return {
+        **user,
+        "access_token": access_token,
+    }
